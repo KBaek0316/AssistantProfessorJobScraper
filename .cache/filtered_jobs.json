@@ -2188,5 +2188,15 @@
     "fit_score": 1,
     "fit_reason": "Irrelevant academic field focused on Clinical Exercise Physiology with no overlap with transportation engineering or urban planning.",
     "date_filtered": "2026-11-28"
+  },
+  {
+    "id": "c8ed11b42b5ed451",
+    "title": "Academic Professional Track (Non-Tenure): Open Rank & Title (College Station Campus)",
+    "institution": "Texas A&M University",
+    "link": "http://engineering.academickeys.com/job/q4atdfuy/Assistant-Professor",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "The position is a non-tenure track academic professional appointment in construction science, which falls outside the candidate's core transportation engineering profile.",
+    "date_filtered": "2026-11-29"
   }
 ]
