@@ -2230,16 +2230,6 @@
     "date_filtered": "2026-11-30"
   },
   {
-    "id": "392f764aa34025ce",
-    "title": "Admissions Counselor (Assistant Professor), Admissions",
-    "institution": "Fashion Institute of Technology",
-    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179628280&Title=Admissions%20Counselor%20%28Assistant%20Professor%29%2C%20Admissions",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "This is an admissions counselor staff role carrying a miscellaneous administrative title rather than an academic faculty teaching or research appointment.",
-    "date_filtered": "2026-11-30"
-  },
-  {
     "id": "55a5f32e1bc3751a",
     "title": "Assistant Professor - Biology",
     "institution": "LaGuardia Community College",
@@ -2340,16 +2330,6 @@
     "date_filtered": "2026-11-30"
   },
   {
-    "id": "30591b6dd554e243",
-    "title": "Assistant Professor of Production",
-    "institution": "University of California, Los Angeles (UCLA)",
-    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179624490&Title=Assistant%20Professor%20of%20Production",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: The position focuses on production rather than transportation engineering or urban planning.",
-    "date_filtered": "2026-11-30"
-  },
-  {
     "id": "998033e9425e54e8",
     "title": "Assistant/Associate Professor AVED",
     "institution": "Oklahoma State University",
@@ -2358,5 +2338,15 @@
     "fit_score": 2,
     "fit_reason": "Screened out due to generic title and lack of description indicating any transportation engineering or urban planning focus.",
     "date_filtered": "2026-11-30"
+  },
+  {
+    "id": "59909144023b1380",
+    "title": "Associate Professor or DTU Tenure Track Assistant Professor in High Voltage Engineering",
+    "institution": "Technical University of Denmark",
+    "link": "https://www.jobs.ac.uk/job/DTO948/associate-professor-or-dtu-tenure-track-assistant-professor-in-high-voltage-engineering",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Position focuses purely on high-voltage engineering, insulation systems, and physical power grid equipment, bearing no relation to transportation planning or travel behavior analysis.",
+    "date_filtered": "2026-12-02"
   }
 ]
