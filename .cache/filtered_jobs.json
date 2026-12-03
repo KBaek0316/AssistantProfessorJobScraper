@@ -2348,5 +2348,75 @@
     "fit_score": 2,
     "fit_reason": "Position focuses purely on high-voltage engineering, insulation systems, and physical power grid equipment, bearing no relation to transportation planning or travel behavior analysis.",
     "date_filtered": "2026-12-02"
+  },
+  {
+    "id": "de129b7baf637af0",
+    "title": "Academic Professional Track (Non-Tenure): Open Rank & Title",
+    "institution": "Texas A&M University - College Station",
+    "link": "http://engineering.academickeys.com/job/et6vybxk/LECTURER-in-MECHATRONICS-ENGINEERING--100-FULLTIME-APPOINTMENT",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Screened out due to non-matching subfield in Construction Science and Management.",
+    "date_filtered": "2026-12-03"
+  },
+  {
+    "id": "9b6fb928277c1942",
+    "title": "Airbus Synthetic Flight Instructor (SFI)",
+    "institution": "Airbus",
+    "link": "https://kr.linkedin.com/jobs/view/airbus-synthetic-flight-instructor-sfi-at-airbus-4192389555",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out as a flight instructor training role rather than a university faculty position.",
+    "date_filtered": "2026-12-03"
+  },
+  {
+    "id": "a7c0c850678216db",
+    "title": "Flight Simulator Instructor (B747/B777)-EN",
+    "institution": "CAE",
+    "link": "https://kr.linkedin.com/jobs/view/flight-simulator-instructor-b747-b777-en-at-cae-4411549464",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out as a commercial flight simulator instructor position rather than an academic faculty appointment.",
+    "date_filtered": "2026-12-03"
+  },
+  {
+    "id": "d4eed90802b9f0f0",
+    "title": "F16 Part-Time Casual Instructor Pilot",
+    "institution": "Valiant Integrated Services",
+    "link": "https://kr.linkedin.com/jobs/view/f16-part-time-casual-instructor-pilot-at-valiant-integrated-services-4483139885",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out as a military flight simulator instructor position unrelated to academic faculty hiring.",
+    "date_filtered": "2026-12-03"
+  },
+  {
+    "id": "699310b717b5d28c",
+    "title": "WARSIM/JCATS Instructor Controller",
+    "institution": "Valiant Integrated Services",
+    "link": "https://kr.linkedin.com/jobs/view/warsim-jcats-instructor-controller-at-valiant-integrated-services-4430736441",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out as a military simulation instructor role rather than an academic faculty position.",
+    "date_filtered": "2026-12-03"
+  },
+  {
+    "id": "6f1794b0a410d562",
+    "title": "Assistant Professor @Kochi \u2013 Arts and Sciences",
+    "institution": "Amrita Vishwa Vidyapeetham",
+    "link": "https://jp.linkedin.com/jobs/view/assistant-professor-%40kochi-%E2%80%93-arts-and-sciences-at-amrita-vishwa-vidyapeetham-4494818742",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out due to snippet-only description lacking sufficient department and specialization details for evaluation.",
+    "date_filtered": "2026-12-03"
+  },
+  {
+    "id": "1b13212f48c6b07e",
+    "title": "Assistant Professor of AI, Automation, Robotics, and Emerging Technologies in Structures and Construction",
+    "institution": "University of Missouri-Columbia",
+    "link": "https://www.linkedin.com/jobs/view/assistant-professor-of-ai-automation-robotics-and-emerging-technologies-in-structures-and-construction-at-university-of-missouri-columbia-4491420108",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Screened out due to mismatch in subdiscipline: the position focuses entirely on structural engineering and construction management rather than transportation engineering.",
+    "date_filtered": "2026-12-03"
   }
 ]
