@@ -2400,24 +2400,14 @@
     "date_filtered": "2026-12-04"
   },
   {
-    "id": "7ca0f820af7d3302",
-    "title": "Academic Professional Track (Non-Tenure): Open Rank & Title (College Station Campus) Texas A&M University - College Station Department of Construction Science Posted Oct. 22, 2026",
-    "institution": "Academic Institution",
-    "link": "http://engineering.academickeys.com/job/vl1y07qc/Academic-Professional-Track-NonTenure-Open-Rank--Title-College-Station-Campus",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out as a non-tenure track construction science instructional position outside the candidate's core transportation engineering profile.",
-    "date_filtered": "2026-12-05"
-  },
-  {
     "id": "2c723ef69bab0a1f",
     "title": "Visiting Assistant Professor of Psychology",
     "institution": "Haverford College",
     "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179634206&Title=Visiting%20Assistant%20Professor%20of%20Psychology",
     "status": "Filtered (Non-Faculty / Seniority)",
     "fit_score": 1,
-    "fit_reason": "Screened out because the position is in Psychology, which is entirely outside the candidate's transportation engineering and urban planning profile.",
-    "date_filtered": "2026-12-05"
+    "fit_reason": "Screened out: Position is in Psychology, which is completely outside the candidate's core field of Transportation Engineering and Planning.",
+    "date_filtered": "2026-12-06"
   },
   {
     "id": "4fb0ec39611ebd85",
@@ -2426,8 +2416,8 @@
     "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179633912&Title=Assistant%20Professor%20Integrative%20Vertebrate%20Biology",
     "status": "Filtered (Non-Faculty / Seniority)",
     "fit_score": 1,
-    "fit_reason": "Screened out due to being in Biology, which is an irrelevant discipline outside the candidate's engineering and planning fields.",
-    "date_filtered": "2026-12-05"
+    "fit_reason": "Screened out: Position is in Integrative Vertebrate Biology, which is completely outside the candidate's core field of Transportation Engineering.",
+    "date_filtered": "2026-12-06"
   },
   {
     "id": "eb208fe19ba5267a",
@@ -2436,7 +2426,7 @@
     "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179633028&Title=Assistant%20Professor%20Vector%2DBorne%20Diseases",
     "status": "Filtered (Non-Faculty / Seniority)",
     "fit_score": 1,
-    "fit_reason": "Screened out because the position is in Vector-Borne Diseases / Public Health, which is completely outside the candidate's engineering profile.",
-    "date_filtered": "2026-12-05"
+    "fit_reason": "Screened out: Position focuses on Vector-Borne Diseases in public and environmental health/biology, completely unrelated to transportation engineering.",
+    "date_filtered": "2026-12-06"
   }
 ]
