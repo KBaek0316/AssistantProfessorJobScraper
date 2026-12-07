@@ -2400,33 +2400,103 @@
     "date_filtered": "2026-12-04"
   },
   {
+    "id": "68969d6ae84cf173",
+    "title": "Academic Professional Track (Non-Tenure): Open Rank & Title",
+    "institution": "Texas A&M University - College Station",
+    "link": "http://engineering.academickeys.com/job/ermi09a1/TTT-Faculty-Position--Materials-Science--Engineering",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "This position focuses on construction science and management, an explicitly non-matching civil subfield outside transportation engineering.",
+    "date_filtered": "2026-12-07"
+  },
+  {
+    "id": "5e4866426b458add",
+    "title": "Assistant or Associate Professor in Quantum Information Science and Engineering",
+    "institution": "Stony Brook University",
+    "link": "https://engineering.academickeys.com/job/dnpi371v/Assistant-or-Associate-Professor-in-Quantum-Information-Science-and-Engineering",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This position focuses on quantum information science and engineering, which is completely outside the candidate's core expertise in transportation engineering.",
+    "date_filtered": "2026-12-07"
+  },
+  {
+    "id": "a0ea9b701b12c806",
+    "title": "Assistant/Associate Clinical Professor and Director of Introductory Pharmacy Practice Experiences",
+    "institution": "Northeastern University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179634549&Title=Assistant%2FAssociate%20Clinical%20Professor%20and%20Director%20of%20Introductory%20Pharmacy%20Practice%20Experiences%20%2D%20Department%20of%20Pharmacy%20and%20Health%20Systems%20Sciences",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This position is in pharmacy practice and health systems, which is entirely unrelated to transportation engineering.",
+    "date_filtered": "2026-12-07"
+  },
+  {
     "id": "2c723ef69bab0a1f",
     "title": "Visiting Assistant Professor of Psychology",
     "institution": "Haverford College",
     "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179634206&Title=Visiting%20Assistant%20Professor%20of%20Psychology",
-    "status": "Filtered (Non-Faculty / Seniority)",
+    "status": "Filtered (Low Relevance)",
     "fit_score": 1,
-    "fit_reason": "Screened out: Position is in Psychology, which is completely outside the candidate's core field of Transportation Engineering and Planning.",
-    "date_filtered": "2026-12-06"
+    "fit_reason": "This position is in psychology, which is completely outside the candidate's target field of transportation engineering and urban planning.",
+    "date_filtered": "2026-12-07"
   },
   {
     "id": "4fb0ec39611ebd85",
     "title": "Assistant Professor Integrative Vertebrate Biology",
     "institution": "Georgia Southern University",
     "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179633912&Title=Assistant%20Professor%20Integrative%20Vertebrate%20Biology",
-    "status": "Filtered (Non-Faculty / Seniority)",
+    "status": "Filtered (Low Relevance)",
     "fit_score": 1,
-    "fit_reason": "Screened out: Position is in Integrative Vertebrate Biology, which is completely outside the candidate's core field of Transportation Engineering.",
-    "date_filtered": "2026-12-06"
+    "fit_reason": "This position is in vertebrate biology, which is completely unrelated to transportation engineering.",
+    "date_filtered": "2026-12-07"
   },
   {
     "id": "eb208fe19ba5267a",
     "title": "Assistant Professor Vector-Borne Diseases",
     "institution": "Georgia Southern University",
     "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179633028&Title=Assistant%20Professor%20Vector%2DBorne%20Diseases",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This position focuses on vector-borne diseases in biology, which is completely unrelated to transportation engineering.",
+    "date_filtered": "2026-12-07"
+  },
+  {
+    "id": "9b6fb928277c1942",
+    "title": "Airbus Synthetic Flight Instructor (SFI)",
+    "institution": "Airbus",
+    "link": "https://kr.linkedin.com/jobs/view/airbus-synthetic-flight-instructor-sfi-at-airbus-4192389555",
     "status": "Filtered (Non-Faculty / Seniority)",
     "fit_score": 1,
-    "fit_reason": "Screened out: Position focuses on Vector-Borne Diseases in public and environmental health/biology, completely unrelated to transportation engineering.",
-    "date_filtered": "2026-12-06"
+    "fit_reason": "Screened out: Non-faculty position as a commercial synthetic flight instructor for Airbus Korea.",
+    "date_filtered": "2026-12-07"
+  },
+  {
+    "id": "3ec4840688af2db3",
+    "title": "Flight Simulator Instructor A320 / B737-EN",
+    "institution": "CAE",
+    "link": "https://kr.linkedin.com/jobs/view/flight-simulator-instructor-a320-b737-en-at-cae-4411538607",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Position is a corporate flight simulator instructor role at a private training organization, not an academic faculty appointment.",
+    "date_filtered": "2026-12-07"
+  },
+  {
+    "id": "d4eed90802b9f0f0",
+    "title": "F16 Part-Time Casual Instructor Pilot",
+    "institution": "Valiant Integrated Services",
+    "link": "https://kr.linkedin.com/jobs/view/f16-part-time-casual-instructor-pilot-at-valiant-integrated-services-4483139885",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Position is a non-academic, part-time flight instructor role for a private defense contractor.",
+    "date_filtered": "2026-12-07"
+  },
+  {
+    "id": "6f1794b0a410d562",
+    "title": "Assistant Professor @Kochi \u2013 Arts and Sciences",
+    "institution": "Amrita Vishwa Vidyapeetham",
+    "link": "https://jp.linkedin.com/jobs/view/assistant-professor-%40kochi-%E2%80%93-arts-and-sciences-at-amrita-vishwa-vidyapeetham-4494818742",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Location outside target geographic scope (Kochi, India).",
+    "date_filtered": "2026-12-07"
   }
 ]
