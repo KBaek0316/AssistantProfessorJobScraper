@@ -2460,43 +2460,73 @@
     "date_filtered": "2026-12-07"
   },
   {
-    "id": "9b6fb928277c1942",
-    "title": "Airbus Synthetic Flight Instructor (SFI)",
-    "institution": "Airbus",
-    "link": "https://kr.linkedin.com/jobs/view/airbus-synthetic-flight-instructor-sfi-at-airbus-4192389555",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: Non-faculty position as a commercial synthetic flight instructor for Airbus Korea.",
-    "date_filtered": "2026-12-07"
-  },
-  {
-    "id": "3ec4840688af2db3",
-    "title": "Flight Simulator Instructor A320 / B737-EN",
-    "institution": "CAE",
-    "link": "https://kr.linkedin.com/jobs/view/flight-simulator-instructor-a320-b737-en-at-cae-4411538607",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: Position is a corporate flight simulator instructor role at a private training organization, not an academic faculty appointment.",
-    "date_filtered": "2026-12-07"
-  },
-  {
-    "id": "d4eed90802b9f0f0",
-    "title": "F16 Part-Time Casual Instructor Pilot",
+    "id": "699310b717b5d28c",
+    "title": "WARSIM/JCATS Instructor Controller",
     "institution": "Valiant Integrated Services",
-    "link": "https://kr.linkedin.com/jobs/view/f16-part-time-casual-instructor-pilot-at-valiant-integrated-services-4483139885",
+    "link": "https://kr.linkedin.com/jobs/view/warsim-jcats-instructor-controller-at-valiant-integrated-services-4430736441",
     "status": "Filtered (Non-Faculty / Seniority)",
     "fit_score": 1,
-    "fit_reason": "Screened out: Position is a non-academic, part-time flight instructor role for a private defense contractor.",
-    "date_filtered": "2026-12-07"
+    "fit_reason": "Screened out: Non-faculty position (military exercise instructor role at a private defense contractor).",
+    "date_filtered": "2026-12-08"
   },
   {
-    "id": "6f1794b0a410d562",
-    "title": "Assistant Professor @Kochi \u2013 Arts and Sciences",
-    "institution": "Amrita Vishwa Vidyapeetham",
-    "link": "https://jp.linkedin.com/jobs/view/assistant-professor-%40kochi-%E2%80%93-arts-and-sciences-at-amrita-vishwa-vidyapeetham-4494818742",
+    "id": "7b298587f8cb25d4",
+    "title": "Assistant Professor - Air Quality and Climate (Canada Impact+ Emerging Leaders Award)",
+    "institution": "University of Toronto",
+    "link": "http://engineering.academickeys.com/job/zmclv76b/Assistant-Professor--Air-Quality-and-Climate-Canada-Impact-Emerging-Leaders-Award",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "The position is located in Chemical Engineering and Applied Chemistry focusing on atmospheric sciences and air quality modeling, which aligns with non-matching environmental subdisciplines rather than transportation systems.",
+    "date_filtered": "2026-12-08"
+  },
+  {
+    "id": "69cabe06f425dcc8",
+    "title": "Tenure Track Assistant Professor of Economics",
+    "institution": "George Mason University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179635646&Title=Tenure%20Track%20Assistant%20Professor%20of%20Economics",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "The position is for a faculty member in an Economics department, which is outside the candidate's core field of Transportation Engineering and Urban Planning.",
+    "date_filtered": "2026-12-08"
+  },
+  {
+    "id": "2d41c464ac323012",
+    "title": "Academic Professional Track (Non-Tenure): Open Rank & Title",
+    "institution": "Texas A&M University Galveston",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179635464&Title=Academic%20Professional%20Track%20%28Non%2DTenure%29%3A%20Open%20Rank%20%26%20Title",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "The position requires a U.S. Coast Guard Unlimited Deck License and 5+ years of deck officer experience to teach maritime seamanship and USCG certification courses, which does not align with the candidate's transportation engineering background.",
+    "date_filtered": "2026-12-08"
+  },
+  {
+    "id": "62b55cfd05d0b12f",
+    "title": "Assistant Professor, Mineral Processing and Extractive Metallurgical Engineering",
+    "institution": "Colorado School of Mines",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179635218&Title=Assistant%20Professor%2C%20Mineral%20Processing%20and%20Extractive%20Metallurgical%20Engineering",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "The position is in Mineral Processing and Extractive Metallurgical Engineering, which is completely outside the candidate's core background in Transportation Engineering.",
+    "date_filtered": "2026-12-08"
+  },
+  {
+    "id": "ed5819293bf31dee",
+    "title": "Assistant/Associate/Full Teaching Professor and Master of Natural Resources Director",
+    "institution": "University of Wisconsin - Stevens Point",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179635124&Title=Assistant%2FAssociate%2FFull%20Teaching%20Professor%20and%20Master%20of%20Natural%20Resources%20Director",
     "status": "Filtered (Non-Faculty / Seniority)",
     "fit_score": 1,
-    "fit_reason": "Screened out: Location outside target geographic scope (Kochi, India).",
-    "date_filtered": "2026-12-07"
+    "fit_reason": "The position is an administrative director role in Natural Resources, not a faculty position in Transportation Engineering or Urban Planning.",
+    "date_filtered": "2026-12-08"
+  },
+  {
+    "id": "6f458e1c81ea3ffb",
+    "title": "Clinical Assistant, Associate, or Full Professor of Hotel Real Estate Finance",
+    "institution": "New York University",
+    "link": "https://jobs.chronicle.com/job/38074827/clinical-assistant-associate-or-full-professor-of-hotel-real-estate-finance/?LinkSource=PromotedJob",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Position focuses on hotel real estate finance and hospitality management, which is completely unrelated to the candidate's core field of transportation engineering and travel behavior modeling.",
+    "date_filtered": "2026-12-08"
   }
 ]
