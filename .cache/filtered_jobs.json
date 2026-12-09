@@ -2460,16 +2460,6 @@
     "date_filtered": "2026-12-07"
   },
   {
-    "id": "699310b717b5d28c",
-    "title": "WARSIM/JCATS Instructor Controller",
-    "institution": "Valiant Integrated Services",
-    "link": "https://kr.linkedin.com/jobs/view/warsim-jcats-instructor-controller-at-valiant-integrated-services-4430736441",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: Non-faculty position (military exercise instructor role at a private defense contractor).",
-    "date_filtered": "2026-12-08"
-  },
-  {
     "id": "7b298587f8cb25d4",
     "title": "Assistant Professor - Air Quality and Climate (Canada Impact+ Emerging Leaders Award)",
     "institution": "University of Toronto",
@@ -2510,16 +2500,6 @@
     "date_filtered": "2026-12-08"
   },
   {
-    "id": "ed5819293bf31dee",
-    "title": "Assistant/Associate/Full Teaching Professor and Master of Natural Resources Director",
-    "institution": "University of Wisconsin - Stevens Point",
-    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179635124&Title=Assistant%2FAssociate%2FFull%20Teaching%20Professor%20and%20Master%20of%20Natural%20Resources%20Director",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "The position is an administrative director role in Natural Resources, not a faculty position in Transportation Engineering or Urban Planning.",
-    "date_filtered": "2026-12-08"
-  },
-  {
     "id": "6f458e1c81ea3ffb",
     "title": "Clinical Assistant, Associate, or Full Professor of Hotel Real Estate Finance",
     "institution": "New York University",
@@ -2528,5 +2508,45 @@
     "fit_score": 1,
     "fit_reason": "Position focuses on hotel real estate finance and hospitality management, which is completely unrelated to the candidate's core field of transportation engineering and travel behavior modeling.",
     "date_filtered": "2026-12-08"
+  },
+  {
+    "id": "9acb1deafe8698c2",
+    "title": "Assistant Clinical Professor in the Department of Pharmacy and Health Systems Sciences",
+    "institution": "Northeastern University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179634548&Title=Assistant%20Clinical%20Professor%20in%20the%20Department%20of%20Pharmacy%20and%20Health%20Systems%20Sciences",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Screened out: Clinical faculty position in Pharmacy and Health Systems Sciences, completely outside transportation engineering and urban planning.",
+    "date_filtered": "2026-12-09"
+  },
+  {
+    "id": "5e0bb7b0148c6ed8",
+    "title": "Part - Time Instructor, DOT Transportation - DWED - FY 2027",
+    "institution": "College of Southern Nevada",
+    "link": "https://jobs.chronicle.com/job/38063177/part-time-instructor-dot-transportation-dwed-fy-2027/",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Part-time vocational/technical instructor role focused on DOT regulatory compliance and commercial vehicle safety inspections.",
+    "date_filtered": "2026-12-09"
+  },
+  {
+    "id": "dfd7d386b853b723",
+    "title": "Assistant Professor, Electrical and Computer Engineering",
+    "institution": "Wayne State University",
+    "link": "https://engineering.academickeys.com/job/084et1hb/Assistant-Professor-Electrical-and-Computer-Engineering",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Screened out: The position is strictly dedicated to Electrical and Computer Engineering (integrated circuits, electromagnetics, and hardware for AI data centers) with no transportation engineering component.",
+    "date_filtered": "2026-12-09"
+  },
+  {
+    "id": "227ae7395b0487b4",
+    "title": "Assistant Professor - Biology",
+    "institution": "LaGuardia Community College",
+    "link": "https://jobs.chronicle.com/job/38071044/assistant-professor-biology/",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Faculty position in Biology focusing on anatomy, physiology, and organismal biology, completely unrelated to transportation engineering.",
+    "date_filtered": "2026-12-09"
   }
 ]
