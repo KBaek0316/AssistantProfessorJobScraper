@@ -2520,16 +2520,6 @@
     "date_filtered": "2026-12-09"
   },
   {
-    "id": "5e0bb7b0148c6ed8",
-    "title": "Part - Time Instructor, DOT Transportation - DWED - FY 2027",
-    "institution": "College of Southern Nevada",
-    "link": "https://jobs.chronicle.com/job/38063177/part-time-instructor-dot-transportation-dwed-fy-2027/",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: Part-time vocational/technical instructor role focused on DOT regulatory compliance and commercial vehicle safety inspections.",
-    "date_filtered": "2026-12-09"
-  },
-  {
     "id": "dfd7d386b853b723",
     "title": "Assistant Professor, Electrical and Computer Engineering",
     "institution": "Wayne State University",
@@ -2548,5 +2538,75 @@
     "fit_score": 1,
     "fit_reason": "Screened out: Faculty position in Biology focusing on anatomy, physiology, and organismal biology, completely unrelated to transportation engineering.",
     "date_filtered": "2026-12-09"
+  },
+  {
+    "id": "68cc4c7c05640818",
+    "title": "Assistant/Associate /Professor in Psychiatry",
+    "institution": "Arabian Gulf University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179638105&Title=Assistant%2FAssociate%20%2FProfessor%20in%20Psychiatry",
+    "status": "Filtered (Location Outside Scope)",
+    "fit_score": null,
+    "fit_reason": "",
+    "date_filtered": "2026-12-10"
+  },
+  {
+    "id": "ea57b2fcb5d23121",
+    "title": "Assistant/Associate Professor in Obstetrics and Gynecology",
+    "institution": "Arabian Gulf University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179637942&Title=Assistant%2FAssociate%20Professor%20in%20Obstetrics%20and%20Gynecology",
+    "status": "Filtered (Location Outside Scope)",
+    "fit_score": null,
+    "fit_reason": "",
+    "date_filtered": "2026-12-10"
+  },
+  {
+    "id": "ce60ab54a45d8c63",
+    "title": "Academic Professional Track (Non-Tenure): Open Rank & Title (McAllen Campus)",
+    "institution": "Texas A&M University - McAllen",
+    "link": "http://engineering.academickeys.com/job/uxedcnqh/Assistant-Professor-in-Aerospace-Engineering",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out due to irrelevant focus on Construction Engineering and Management at the McAllen campus.",
+    "date_filtered": "2026-12-10"
+  },
+  {
+    "id": "39c1290f121b790f",
+    "title": "Assistant Professor Position in Quantum Computing",
+    "institution": "Florida Atlantic University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179637330&Title=Assistant%20Professor%20Position%20in%20Quantum%20Computing",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Poor fit as the position is focused entirely on quantum computing and information science.",
+    "date_filtered": "2026-12-10"
+  },
+  {
+    "id": "c45ac85d41a29ab8",
+    "title": "Tenured/Tenure-Track: Open Rank - Physical Marine Scientist & Geological Marine Scientist",
+    "institution": "Texas A&M University Galveston",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179638233&Title=Tenured%2FTenure%2DTrack%3A%20Open%20Rank%20%2D%20Physical%20Marine%20Scientist%20%26%20Geological%20Marine%20Scientist",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out due to irrelevant focus on physical and geological marine science.",
+    "date_filtered": "2026-12-10"
+  },
+  {
+    "id": "1460215456b89af9",
+    "title": "Abdominal Organ Procurement Surgeon",
+    "institution": "University of Wisconsin - Madison",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179637896&Title=Abdominal%20Organ%20Procurement%20Surgeon%20%28Assistant%2C%20Associate%2C%20Professor%20%2D%20CHS%2FCT%29",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out as a medical faculty position in surgical medicine.",
+    "date_filtered": "2026-12-10"
+  },
+  {
+    "id": "02fece48dadfa7bd",
+    "title": "Assistant Professor and Assistant/Associate Program Director, Master of Science in Human Genetics and Genetic Counseling",
+    "institution": "Keck Graduate Institute",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179637551&Title=Assistant%20Professor%20and%20Assistant%2FAssociate%20Program%20Director%2C%20Master%20of%20Science%20in%20Human%20Genetics%20and%20Genetic%20Counseling",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out as a genetic counseling and human genetics faculty position.",
+    "date_filtered": "2026-12-10"
   }
 ]
