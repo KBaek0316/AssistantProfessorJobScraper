@@ -2608,5 +2608,75 @@
     "fit_score": 1,
     "fit_reason": "Screened out as a genetic counseling and human genetics faculty position.",
     "date_filtered": "2026-12-10"
+  },
+  {
+    "id": "0dc4757d6961ebe7",
+    "title": "Academic Professional Track (Non-Tenure): Open Rank & Title (McAllen Campus)",
+    "institution": "Texas A&M University - McAllen",
+    "link": "http://engineering.academickeys.com/job/2el6qytn/TenureTrack-Assistant-Professor",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Screened out due to focus on construction science and management, an irrelevant civil engineering subfield for the candidate.",
+    "date_filtered": "2026-12-11"
+  },
+  {
+    "id": "9fc144a24ff0a3fd",
+    "title": "Assistant Professor of Mechanical Engineering",
+    "institution": "Temple University",
+    "link": "https://engineering.academickeys.com/job/o7ngl2p8/Assistant-Professor-of-Mechanical-Engineering",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Screened out due to technical mismatch, focusing specifically on microfluidics and thermal microsystems in mechanical engineering.",
+    "date_filtered": "2026-12-11"
+  },
+  {
+    "id": "a8980e9ccec76e10",
+    "title": "Assistant Professor Position in Electrical Engineering",
+    "institution": "Florida Atlantic University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179637332&Title=Assistant%20Professor%20Position%20in%20Electrical%20Engineering",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Screened out due to focus on semiconductors and microelectronics in electrical engineering, which falls outside the candidate's core expertise.",
+    "date_filtered": "2026-12-11"
+  },
+  {
+    "id": "e14117fdb84f8351",
+    "title": "Assistant Professor of German",
+    "institution": "Hope College",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179639950&Title=Assistant%20Professor%20of%20German",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out as an irrelevant position in German language and culture.",
+    "date_filtered": "2026-12-11"
+  },
+  {
+    "id": "57808807b6146521",
+    "title": "Assistant Professor Educational Psychology",
+    "institution": "Georgia Southern University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179638715&Title=Assistant%20Professor%20Educational%20Psychology",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out as an irrelevant position in educational psychology.",
+    "date_filtered": "2026-12-11"
+  },
+  {
+    "id": "7961925cc8e8de90",
+    "title": "Assistant Professor or Assistant Professor of Instruction in the Department of Occupational Therapy",
+    "institution": "University of South Alabama",
+    "link": "https://jobs.chronicle.com/job/38076943/assistant-professor-or-assistant-professor-of-instruction-in-the-department-of-occupational-therapy/",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out as an irrelevant position in occupational therapy.",
+    "date_filtered": "2026-12-11"
+  },
+  {
+    "id": "59473390e862b226",
+    "title": "Assistant Professor in Pharmacy Practice - 2 Posts",
+    "institution": "University of Bradford",
+    "link": "https://www.jobs.ac.uk/job/DTY210/assistant-professor-in-pharmacy-practice-2-posts",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Position is in pharmacy practice and clinical education, which is completely outside the candidate's core field of transportation engineering.",
+    "date_filtered": "2026-12-11"
   }
 ]
