@@ -2670,13 +2670,33 @@
     "date_filtered": "2026-12-11"
   },
   {
+    "id": "a8fb196731ac2c47",
+    "title": "Assistant Professor - Mechanical Engineering",
+    "institution": "University of Texas Rio Grande Valley",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179640279&Title=Assistant%20Professor%20%2D%20Mechanical%20Engineering",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "The position is specifically dedicated to thermal science and aerospace research in mechanical engineering, which is a non-matching engineering discipline.",
+    "date_filtered": "2026-12-12"
+  },
+  {
+    "id": "170d25b493cbabd4",
+    "title": "Non Tenure Track Assistant Professor Forensic Science",
+    "institution": "Georgia Southern University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179640257&Title=Non%20Tenure%20Track%20Assistant%20Professor%20Forensic%20Science",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Forensic science is completely unrelated to the candidate's core expertise in transportation engineering and urban planning.",
+    "date_filtered": "2026-12-12"
+  },
+  {
     "id": "59473390e862b226",
-    "title": "Assistant Professor in Pharmacy Practice - 2 Posts",
+    "title": "Assistant Professor in Pharmacy Practice",
     "institution": "University of Bradford",
     "link": "https://www.jobs.ac.uk/job/DTY210/assistant-professor-in-pharmacy-practice-2-posts",
-    "status": "Filtered (Non-Faculty / Seniority)",
+    "status": "Filtered (Low Relevance)",
     "fit_score": 1,
-    "fit_reason": "Screened out: Position is in pharmacy practice and clinical education, which is completely outside the candidate's core field of transportation engineering.",
-    "date_filtered": "2026-12-11"
+    "fit_reason": "Pharmacy practice is entirely outside the candidate's target field of civil and transportation engineering.",
+    "date_filtered": "2026-12-12"
   }
 ]
