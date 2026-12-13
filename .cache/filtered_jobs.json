@@ -2698,5 +2698,15 @@
     "fit_score": 1,
     "fit_reason": "Pharmacy practice is entirely outside the candidate's target field of civil and transportation engineering.",
     "date_filtered": "2026-12-12"
+  },
+  {
+    "id": "36a827a45ecd1554",
+    "title": "Open Rank Faculty Positions in Materials Science and Engineering",
+    "institution": "Florida A&M University - Florida State University College of Engineering",
+    "link": "http://engineering.academickeys.com/job/xq7v9iel/Open-Rank-Faculty-Positions-in-Materials-Science-and-Engineering",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This open-rank tenure-track search in Materials Science and Engineering focuses on experimental, computational, and theoretical materials research, which is completely outside the candidate's expertise in Transportation Engineering and Planning.",
+    "date_filtered": "2026-12-13"
   }
 ]
