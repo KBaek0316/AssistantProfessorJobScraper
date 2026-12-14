@@ -279,7 +279,7 @@ def main():
 
     # 2. Scrape Job Postings (with per-board time budget and rate-limit circuit breaker)
     import time as _time
-    MAX_SCRAPER_SECONDS = 300  # 5-minute ceiling per job board so one slow/blocked site never hangs the run
+    MAX_SCRAPER_SECONDS = 420  # 7-minute ceiling per job board so one slow/blocked site never hangs the run
     scraped_postings = []
     seen_urls_overall = set()
 

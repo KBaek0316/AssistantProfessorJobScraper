@@ -2708,5 +2708,405 @@
     "fit_score": 1,
     "fit_reason": "This open-rank tenure-track search in Materials Science and Engineering focuses on experimental, computational, and theoretical materials research, which is completely outside the candidate's expertise in Transportation Engineering and Planning.",
     "date_filtered": "2026-12-13"
+  },
+  {
+    "id": "710c0a6444b693ad",
+    "title": "Assistant/Associate Professor, Marine Transportation",
+    "institution": "California Polytechnic State University Maritime Academy (Cal Poly Maritime)",
+    "link": "https://www.linkedin.com/jobs/view/assistant-associate-professor-marine-transportation-at-cal-poly-maritime-academy-4477628852",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Focuses on maritime instruction, vessel operations, and USCG Merchant Mariner credentials rather than land-based transportation engineering, transit planning, or travel behavior.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "71bb289b3ea4cea2",
+    "title": "Assistant Professor - Aviation (Aircraft Systems and/or Professional Flight)",
+    "institution": "San Jos\u00e9 State University",
+    "link": "https://www.linkedin.com/jobs/view/assistant-professor-%E2%80%93-aviation-aircraft-systems-professional-flight-and-or-aviation-management-at-san-jos%C3%A9-state-university-4473055634",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Focuses on aircraft systems design, flight controls, and pilot/aviation operations rather than surface transportation engineering, public transit, or travel behavior modeling.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "575f8a4914263bc1",
+    "title": "Aeronautics Assistant Professor",
+    "institution": "Liberty University",
+    "link": "https://www.linkedin.com/jobs/view/aeronautics-assistant-professor-at-liberty-university-4492114253",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Requires Part 121 airline experience and focuses on teaching aeronautics, jet systems, and airline operations, which is unrelated to civil/transportation engineering or travel behavior research.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "5d2f2986b0c50034",
+    "title": "Assistant Professor, Air Traffic Management",
+    "institution": "Eastern Kentucky University",
+    "link": "https://www.linkedin.com/jobs/view/assistant-professor-air-traffic-management-at-eku-master-of-public-administration-program-4495781246",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Focuses on undergraduate air traffic control instruction and FAA aviation management rather than civil transportation systems, transit planning, or travel behavior analysis.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "8dd6977580b5f380",
+    "title": "Assistant Professor - Environmental Science",
+    "institution": "Central Michigan University",
+    "link": "https://www.linkedin.com/jobs/view/assistant-professor-environmental-science-at-international-association-for-great-lakes-research-4498316592",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Focuses on hydrology, water resources, and contaminant transport in Earth and Atmospheric Sciences, which falls under irrelevant water resources/hydrology subfields.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "0d69fccdf8f43861",
+    "title": "Assistant Professor in Air Pollution Modeling",
+    "institution": "Aarhus University",
+    "link": "https://dk.linkedin.com/jobs/view/assistant-professor-in-air-pollution-modeling-at-exposim-4501353439",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Focuses on atmospheric processes and numerical air pollution modeling rather than transportation systems engineering, transit operations, or mobility analytics.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "5bc80c2ab198da67",
+    "title": "Assistant or Associate Professor in Purchasing and Supply Chain Management",
+    "institution": "Audencia",
+    "link": "https://fr.linkedin.com/jobs/view/assistant-or-associate-professor-in-purchasing-and-supply-chain-management-nantes-position-ref-isscm27-iap-n-at-audencia-4497438812",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Business school position in purchasing and supply chain management, which falls under irrelevant commercial supply chain and procurement subfields.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "a4fd2e761c0e1eb3",
+    "title": "Assistant or Associate Professor in Political Sciences / Geopolitics",
+    "institution": "Audencia",
+    "link": "https://fr.linkedin.com/jobs/view/assistant-or-associate-professor-in-political-sciences-geopolitics-paris-position-reference-geopo27-aa-at-audencia-4497447519",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This position focuses on Political Sciences, Geopolitics, and International Relations in a business school, which is completely unrelated to Transportation Engineering or Mobility Planning.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "7cb2160dff5bd4e6",
+    "title": "Assistant Professor in Mathematics (Teaching and Research)",
+    "institution": "Heriot-Watt University",
+    "link": "https://uk.linkedin.com/jobs/view/assistant-professor-in-mathematics-at-heriot-watt-university-4496316667",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This position seeks a mathematician specializing in pure and applied mathematical analysis (e.g., PDEs, harmonic analysis), which does not align with Transportation Engineering or Travel Behavior.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "28d0e63be56db282",
+    "title": "Assistant Professor in Air Pollution Modeling",
+    "institution": "Aarhus University",
+    "link": "https://dk.linkedin.com/jobs/view/assistant-professor-in-air-pollution-modeling-at-european-geosciences-union-egu-4498211651",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "The role focuses on atmospheric sciences, chemical transport, and air pollution numerical modeling rather than transportation engineering, transit systems, or travel demand.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "7f47ba8e589109d5",
+    "title": "Assistant/Associate Professor in Sports Management",
+    "institution": "Nanyang Technological University (National Institute of Education)",
+    "link": "https://sg.linkedin.com/jobs/view/assistant-associate-professor-in-sports-management-pess-at-nanyang-technological-university-singapore-4496322763",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This position in Sports Management and Physical Education is completely unrelated to Transportation Engineering or Urban Mobility.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "4d43cd3245a357c0",
+    "title": "Lecturer/Senior Lecturer (International Trade Finance)",
+    "institution": "Temasek Polytechnic",
+    "link": "https://sg.linkedin.com/jobs/view/lecturer-senior-lecturer-international-trade-finance-at-temasek-polytechnic-4494253309",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Position is in international trade finance at a polytechnic institute, completely outside the candidate's transportation engineering background.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "ee7ebec64598c426",
+    "title": "Assistant Professor of Criminology and Criminal Justice",
+    "institution": "Hong Kong Chu Hai College",
+    "link": "https://hk.linkedin.com/jobs/view/assistant-professor-criminology-and-criminal-justice-at-chu-hai-college-of-higher-education-4497788801",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Position focuses on criminology, criminal justice, and policing, completely unrelated to transportation planning or engineering.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "915c9e40c2bc7195",
+    "title": "Assistant Professor / Associate Professor / Professor in Architecture",
+    "institution": "The Hong Kong Polytechnic University",
+    "link": "https://hk.linkedin.com/jobs/view/global-search-for-professor-associate-professor-assistant-professor-in-architecture-ref-261204004-at-the-hong-kong-polytechnic-university-4497389112",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Position is in architecture without detailed specialization provided, representing a poor fit with the candidate's transportation systems background.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "fd838ce868d41aae",
+    "title": "Assistant Professor, Teaching Stream - Aerospace Engineering",
+    "institution": "University of Toronto",
+    "link": "https://ca.linkedin.com/jobs/view/assistant-professor-teaching-stream-aerospace-engineering-at-university-of-toronto-4499367024",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Position is dedicated to aerospace engineering focusing on aeronautics, spacecraft, and aerospace robotics, which does not match passenger transportation systems.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "d5bdf75095b17520",
+    "title": "Assistant Professor / Research Assistant Professor in Applied Policy Studies and Education Futures",
+    "institution": "The Education University of Hong Kong",
+    "link": "https://hk.linkedin.com/jobs/view/assistant-professor-research-assistant-professor-in-academy-for-applied-policy-studies-and-education-futures-ref-2601054-at-the-education-university-of-hong-kong-4500108836",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Position focuses on applied policy studies and education futures, which is unrelated to transportation engineering or urban mobility.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "51221a2bc76b18b0",
+    "title": "Clinical Assistant/Associate Professor in Construction Engineering and Management",
+    "institution": "University of Illinois Chicago",
+    "link": "https://www.linkedin.com/jobs/view/non-tenure-track-clinical-assistant-associate-professor-construction-engineering-and-management-at-university-of-illinois-chicago-4496842691",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "This non-tenure track clinical position focuses on Construction Engineering and Management, a non-transportation civil engineering subdiscipline outside the candidate's core transportation systems expertise.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "9451449205f92ae5",
+    "title": "Assistant Professor (Tenure Track), Hydrodynamic Modeling",
+    "institution": "Stony Brook University",
+    "link": "https://www.linkedin.com/jobs/view/assistant-professor-tenure-track-hydrodynamic-modeling-at-stony-brook-university-4499131046",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This marine and atmospheric sciences search seeks expertise in coastal hydrodynamic and ocean modeling, which is completely unrelated to transportation engineering or travel behavior.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "2e3af3c1be4e9e4d",
+    "title": "Visiting Assistant Professor (Coastal Engineering)",
+    "institution": "UMass Boston",
+    "link": "https://www.linkedin.com/jobs/view/visiting-assistant-professor-coastal-engineering-at-umass-boston-4479609744",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This temporary non-tenure track visiting role focuses on coastal engineering, storm surge flooding, and shoreline climate adaptation, which falls outside the candidate's transportation engineering specialization.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "975942280288ce57",
+    "title": "Assistant Professor in Building and Urban Physics",
+    "institution": "Eindhoven University of Technology",
+    "link": "https://nl.linkedin.com/jobs/view/assistant-professor-in-building-and-urban-physics-at-eindhoven-university-of-technology-4501335965",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "This position focuses on building physics, heat-air-moisture transport, and urban microclimate modeling rather than passenger transportation systems or travel behavior.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "1532e5514e5772ad",
+    "title": "Assistant Professor of Aerospace and Mechanical Engineering",
+    "institution": "University of Southern California",
+    "link": "https://www.linkedin.com/jobs/view/assistant-professor-of-aerospace-and-mechanical-engineering-at-university-of-southern-california-4496724562",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "This Aerospace and Mechanical Engineering search focuses on autonomous aerial vehicles, hypersonic systems, and physical/embodied robotics, which falls under excluded robotics and mechanical hardware subfields.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "a84247287d4e0b22",
+    "title": "Assistant Professor - Physical Education",
+    "institution": "University of Wisconsin-La Crosse",
+    "link": "https://www.linkedin.com/jobs/view/assistant-professor-physical-education-at-university-of-wisconsin-la-crosse-4465589412",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This tenure-track faculty position in Physical Education and Exercise & Sport Science is completely unrelated to Civil Engineering or Transportation Systems.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "1a07f763b5ae8cae",
+    "title": "Assistant Professor of Software Engineering for Intelligent Systems",
+    "institution": "Oakland University",
+    "link": "https://www.linkedin.com/jobs/view/tenure-track-assistant-professor-of-software-engineering-for-intelligent-systems-at-oakland-university-4482772274",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "This joint Computer Science and Electrical/Computer Engineering role focuses on embedded software engineering and on-vehicle AI, which falls outside the candidate's Civil and Transportation Engineering specialization.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "417d64280c989cff",
+    "title": "Assistant Professor - Physical AI & Robotics",
+    "institution": "Texas A&M University",
+    "link": "https://www.linkedin.com/jobs/view/tenure-track-assistant-professor-physical-ai-robotics-at-texas-a-m-university-4492052782",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "The position targets physical AI and robotics, an explicitly non-matching subfield outside transportation engineering, and lacks detailed departmental or specialization descriptions in the snippet.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "86a5948a33311bb2",
+    "title": "Assistant/Associate Professor in Movement and Rehabilitation Sciences",
+    "institution": "Northwestern University",
+    "link": "https://www.linkedin.com/jobs/view/assistant-associate-professor-in-movement-and-rehabilitation-sciences-at-northwestern-university-4268584157",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Movement and Rehabilitation Sciences is a healthcare and biomedical discipline completely unrelated to Transportation Engineering or mobility planning.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "54627f77924d11d7",
+    "title": "Assistant / Associate / Full Professor",
+    "institution": "The University of Texas at Arlington",
+    "link": "https://www.linkedin.com/jobs/view/assistant-associate-full-professor-at-the-university-of-texas-at-arlington-4492954934",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "The Computer Science and Engineering search prioritizes robotics, physical AI, and quantum computing and requires a CS or Computer Engineering Ph.D., which falls outside the candidate's Civil and Transportation Engineering profile.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "5041fe2283920ed5",
+    "title": "Assistant / Associate Professor (Tenure-Track) or Professor (Tenured) in Disease, Development, and Target Discovery",
+    "institution": "Nanyang Technological University",
+    "link": "https://sg.linkedin.com/jobs/view/assistant-associate-professor-tenure-track-or-professor-tenured-in-disease-development-and-target-discovery-at-nanyang-technological-university-singapore-4432368241",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This biomedical research position in disease, development, and target discovery is completely unrelated to Transportation Engineering and Planning.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "947d585afbec754b",
+    "title": "Assistant Professor of Natural Resource Policy and Economics",
+    "institution": "University of Minnesota",
+    "link": "https://www.linkedin.com/jobs/view/assistant-professor-of-natural-resource-policy-and-economics-at-university-of-minnesota-4497905395",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "The position centers on forest economics, natural resource policy, and environmental conflict resolution in the Department of Forest Resources, with no alignment to passenger transportation or transit systems.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "0ab98ae1d403753e",
+    "title": "Assistant Professor - Public Health",
+    "institution": "Texas Tech University Health Sciences Center - Abilene",
+    "link": "https://www.linkedin.com/jobs/view/assistant-professor-public-health-abilene-at-veterans-in-healthcare-4497360199",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This Public Health faculty role focused on clinical health education and public health practice is completely unrelated to Transportation Engineering and Planning.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "0a1a8cd8362507f5",
+    "title": "Senior Lecturer / Lecturer I / Lecturer II",
+    "institution": "Hong Kong Baptist University",
+    "link": "https://hk.linkedin.com/jobs/view/senior-lecturer-lecturer-i-lecturer-ii-school-of-chinese-medicine-at-hong-kong-baptist-university-4497910588",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This teaching-track position in the School of Chinese Medicine is completely unrelated to transportation engineering, planning, or mobility analytics.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "b9a20c7532d32b77",
+    "title": "Associate Professor / Assistant Professor (Nursing)",
+    "institution": "Hong Kong Metropolitan University",
+    "link": "https://hk.linkedin.com/jobs/view/associate-professor-assistant-professor-nursing-n-hs-260008u-at-hong-kong-metropolitan-university-4368601934",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This position requires a Ph.D. in Nursing and focuses on nursing education and health sciences rather than transportation engineering or urban mobility.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "81cc719906a48175",
+    "title": "Open Rank Tenure/Tenure-Track Faculty in Business Analytics/Operations Management",
+    "institution": "The University of Texas at San Antonio",
+    "link": "https://www.linkedin.com/jobs/view/open-rank-tenure-tenure-track-faculty-carlos-alvarez-college-of-business-operations-analytics-at-the-university-of-texas-at-san-antonio-4458282164",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "This business school position focuses on business analytics, operations management, and commercial supply chain management without a focus on transportation engineering or passenger travel behavior.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "7ab908f0f86fa84f",
+    "title": "Assistant Professor, Geography of Energy",
+    "institution": "Texas A&M University",
+    "link": "https://www.linkedin.com/jobs/view/tenure-track-assistant-professor-geography-of-energy-at-texas-a-m-university-4468294676",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "This Geography position focuses on energy demand, production, and human-environmental transitions rather than transportation systems, transit operations, or travel behavior.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "5dc53e761c439502",
+    "title": "Assistant Professor of Geography",
+    "institution": "Grand Rapids Community College",
+    "link": "https://www.linkedin.com/jobs/view/assistant-professor-social-sciences-geography-tenure-track-at-grand-rapids-community-college-4491652274",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "This community college teaching position focuses on general undergraduate geography instruction without transportation engineering research or mobility analytics.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "777c41da2b868d9d",
+    "title": "Open Rank (Tenure Track) Faculty, Institute for Risk Management and Insurance Innovation",
+    "institution": "The University of North Carolina at Chapel Hill",
+    "link": "https://www.linkedin.com/jobs/view/open-rank-tenure-track-at-the-university-of-north-carolina-at-chapel-hill-4499648031",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "This open-rank position focuses on financial risk management and insurance innovation for perils such as extreme weather, pandemics, and cyber-attacks, lacking alignment with transportation engineering or mobility systems.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "0c061b5df9f84e9c",
+    "title": "Assistant Research Professor - Center for Urban Health Equity",
+    "institution": "Morgan State University",
+    "link": "https://www.linkedin.com/jobs/view/assistant-research-professor-center-for-urban-health-equity-at-morgan-state-university-4413110882",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "This research faculty role focuses on urban health equity and public health policy rather than transportation engineering, transit systems, or travel behavior.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "df1dca0b1b5b10ec",
+    "title": "Assistant Professor of Pedology and Soil-Ecoinformatics",
+    "institution": "University of Florida",
+    "link": "https://www.linkedin.com/jobs/view/assistant-professor-pedology-and-soil-ecoinformatic-at-european-geosciences-union-egu-4498215537",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Although it involves geospatial analytics and AI, the position is dedicated to pedology, soil systems, and hydrologic modeling rather than transportation engineering.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "0bf6e26e2be75921",
+    "title": "Assistant Professor of Applied Geospatial Analysis",
+    "institution": "California State Polytechnic University, Pomona",
+    "link": "https://www.linkedin.com/jobs/view/applied-geospatial-analysis-assistant-professor-at-california-state-polytechnic-university-pomona-4467801242",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Despite general geospatial analysis overlap, this faculty role is housed in a Plant Sciences and Agriculture department with no connection to transportation or urban mobility.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "97f9f5bdb6cf9651",
+    "title": "Assistant Professor / Associate Professor in Mathematics",
+    "institution": "Nanyang Technological University (National Institute of Education)",
+    "link": "https://sg.linkedin.com/jobs/view/assistant-associate-professor-in-mathematics-preferably-in-discrete-mathematics-mme-at-nanyang-technological-university-singapore-4496325614",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "This position focuses on pure/discrete mathematics and mathematics teacher education rather than transportation engineering or planning.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "c877d3186295990c",
+    "title": "Associate Professor / Assistant Professor",
+    "institution": "Hong Kong Chu Hai College",
+    "link": "https://hk.linkedin.com/jobs/view/associate-professor-assistant-professor-at-chu-hai-college-of-higher-education-4497794632",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Located in a Department of Finance, this business school faculty position focuses on finance, fintech, and financial data science rather than transportation systems.",
+    "date_filtered": "2026-12-14"
   }
 ]

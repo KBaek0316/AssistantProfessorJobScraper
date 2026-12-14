@@ -177,8 +177,6 @@ Description: {raw_description}
             return ""
 
         src = (posting.source or "").lower()
-        if src == "manual":
-            return ""
         fetched_text = ""
         try:
             if "academickeys" in src or "academickeys.com" in clean_link:
@@ -501,13 +499,12 @@ Description: {raw_description}
             to_call_llm.extend(unscored_candidates)
         else:
             for p in postings:
-                is_manual = (p.source or "").strip().lower() == "manual"
-                if not is_manual and not JobPosting.is_valid_faculty_posting(p.title, p.raw_description or p.summary):
+                if not JobPosting.is_valid_faculty_posting(p.title, p.raw_description or p.summary):
                     p.status = "Filtered (Non-Faculty / Seniority / Adjunct)"
                     p.fit_score = 1
                     p.fit_reason = f"Screened out: Position title '{p.title}' is senior-only, adjunct, continuing education, or non-faculty."
                     continue
-                if not is_manual and p.location and not JobPosting.is_allowed_location(p.location, institution=p.institution):
+                if p.location and not JobPosting.is_allowed_location(p.location, institution=p.institution):
                     p.status = "Filtered (Location Outside Scope)"
                     p.fit_score = 1
                     p.fit_reason = f"Screened out: Location '{p.location}' is outside target geographic scope."

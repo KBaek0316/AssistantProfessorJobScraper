@@ -1,6 +1,6 @@
 import os
 import unittest
-from datetime import date
+from datetime import date, timedelta
 from scrapers.base import JobPosting
 from scrapers.jobsacuk import JobsAcUkScraper
 from scrapers.linkedin import LinkedInScraper
@@ -157,6 +157,8 @@ class TestDeadlineAndStatus(unittest.TestCase):
 
     def test_map_generator_excludes_past_due_and_unscored(self):
         test_map_path = "test_map_out.html"
+        future_dl = (date.today() + timedelta(days=45)).strftime("%Y-%m-%d")
+        past_due_dl = (date.today() - timedelta(days=60)).strftime("%Y-%m-%d")
 
         postings = [
             # Valid active posting
@@ -166,7 +168,7 @@ class TestDeadlineAndStatus(unittest.TestCase):
                 institution="Active University",
                 field="Civil Engineering",
                 location="Minneapolis, MN",
-                deadline="2026-11-01",
+                deadline=future_dl,
                 salary="$100,000",
                 link="https://example.com/active",
                 source="Chronicle",
@@ -182,7 +184,7 @@ class TestDeadlineAndStatus(unittest.TestCase):
                 institution="Past University",
                 field="Civil Engineering",
                 location="Chicago, IL",
-                deadline="2026-06-01",
+                deadline=past_due_dl,
                 salary="$90,000",
                 link="https://example.com/past",
                 source="Chronicle",
@@ -198,7 +200,7 @@ class TestDeadlineAndStatus(unittest.TestCase):
                 institution="Other University",
                 field="Civil Engineering",
                 location="Dallas, TX",
-                deadline="2026-11-01",
+                deadline=future_dl,
                 salary="$80,000",
                 link="https://example.com/low",
                 source="Chronicle",

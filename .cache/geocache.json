@@ -1414,5 +1414,33 @@
   "florida gulf coast university, fort myers, fl": [
     26.4636478,
     -81.7747246
+  ],
+  "wageningen university & research, wageningen, netherlands": [
+    51.985445,
+    5.663212
+  ],
+  "\u00e5lesund, norway": [
+    62.4802364,
+    6.5550739
+  ],
+  "national university of singapore, singapore": [
+    1.2966,
+    103.7764
+  ],
+  "hayward, ca": [
+    37.6688205,
+    -122.080796
+  ],
+  "university of illinois chicago, chicago, il": [
+    41.8748613,
+    -87.6519866
+  ],
+  "california state university, san bernardino, san bernardino, ca": [
+    34.1799047,
+    -117.3263
+  ],
+  "university of idaho, moscow, id": [
+    46.7237978,
+    -117.0206648
   ]
 }

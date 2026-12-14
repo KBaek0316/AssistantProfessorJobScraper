@@ -1084,6 +1084,33 @@ class TestComponents(unittest.TestCase):
                 if os.path.exists(path):
                     os.remove(path)
 
+    def test_linkedin_stochastic_429_recovery_and_hard_breaker(self):
+        """Ensure LinkedInScraper retries stochastic 429s without tripping permanently on 2 transient 429s."""
+        from unittest.mock import MagicMock, patch
+        from scrapers.linkedin import LinkedInScraper
+
+        scraper = LinkedInScraper()
+        r429 = MagicMock(status_code=429, text="")
+        r200 = MagicMock(status_code=200, text="<ul><li>ok</li></ul>")
+
+        # 2 stochastic 429s followed by 200 must recover cleanly without tripping is_rate_limited
+        with patch.object(scraper.session, "get", side_effect=[r429, r429, r200]), \
+             patch("scrapers.linkedin.time.sleep"):
+            resp = scraper._guest_get(scraper.GUEST_URL, params={"keywords": "test"}, max_attempts=4, context="unit")
+            self.assertIsNotNone(resp)
+            self.assertEqual(resp.status_code, 200)
+            self.assertFalse(scraper.is_rate_limited)
+            self.assertEqual(scraper._hard_block_streak, 0)
+
+        # Only MAX_CONSECUTIVE_HARD_BLOCKS consecutive exhausted calls trip the permanent circuit breaker
+        with patch.object(scraper.session, "get", return_value=r429), \
+             patch("scrapers.linkedin.time.sleep"):
+            for i in range(scraper.MAX_CONSECUTIVE_HARD_BLOCKS - 1):
+                scraper._guest_get(scraper.GUEST_URL, max_attempts=2, context=f"fail-{i}")
+                self.assertFalse(scraper.is_rate_limited)
+            scraper._guest_get(scraper.GUEST_URL, max_attempts=2, context="fail-final")
+            self.assertTrue(scraper.is_rate_limited)
+
 
 if __name__ == "__main__":
     unittest.main()
