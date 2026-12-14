@@ -2820,16 +2820,6 @@
     "date_filtered": "2026-12-14"
   },
   {
-    "id": "4d43cd3245a357c0",
-    "title": "Lecturer/Senior Lecturer (International Trade Finance)",
-    "institution": "Temasek Polytechnic",
-    "link": "https://sg.linkedin.com/jobs/view/lecturer-senior-lecturer-international-trade-finance-at-temasek-polytechnic-4494253309",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: Position is in international trade finance at a polytechnic institute, completely outside the candidate's transportation engineering background.",
-    "date_filtered": "2026-12-14"
-  },
-  {
     "id": "ee7ebec64598c426",
     "title": "Assistant Professor of Criminology and Criminal Justice",
     "institution": "Hong Kong Chu Hai College",
@@ -3107,6 +3097,46 @@
     "status": "Filtered (Low Relevance)",
     "fit_score": 2,
     "fit_reason": "Located in a Department of Finance, this business school faculty position focuses on finance, fintech, and financial data science rather than transportation systems.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "e9a2d6b6d6b880fa",
+    "title": "NTT - Faculty Assistant Lecturer/Clinical Assistant Professor - Marketing",
+    "institution": "Southern Illinois University at Carbondale",
+    "link": "https://jobs.chronicle.com/job/38073527/ntt-faculty-assistant-lecturer-clinical-assistant-professor-marketing/",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "This is a non-tenure-track teaching position in marketing and sales within a business school, which is completely irrelevant to transportation engineering and planning.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "2438e7656761b115",
+    "title": "Assistant Professor, Business Law",
+    "institution": "Mount Royal University",
+    "link": "https://ca.linkedin.com/jobs/view/assistant-professor-business-law-at-mount-royal-university-4479471235",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "This faculty position is dedicated to teaching business law within a business school, which has no connection to transportation engineering or planning.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "d90fe6a39d4edc30",
+    "title": "2627-128 (b) - Faculty, Marine Engineering - Strait Area Campus",
+    "institution": "Nova Scotia Community College - NSCC",
+    "link": "https://ca.linkedin.com/jobs/view/2627-128-b-faculty-marine-engineering-strait-area-campus-at-nova-scotia-community-college-nscc-4498826480",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Marine engineering vocational instruction role rather than a university faculty appointment.",
+    "date_filtered": "2026-12-14"
+  },
+  {
+    "id": "4ed8b256e34c4cfd",
+    "title": "Sr. Sensor to Shooter (StS) Instructor",
+    "institution": "Leidos",
+    "link": "https://kr.linkedin.com/jobs/view/sr-sensor-to-shooter-sts-instructor-at-leidos-4495465055",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Non-faculty instructional and staff training position.",
     "date_filtered": "2026-12-14"
   }
 ]

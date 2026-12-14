@@ -1442,5 +1442,29 @@
   "university of idaho, moscow, id": [
     46.7237978,
     -117.0206648
+  ],
+  "university of toronto, greater toronto area, on": [
+    43.6629,
+    -79.3957
+  ],
+  "york university, toronto, on": [
+    43.7741755,
+    -79.504749
+  ],
+  "university of wisconsin\u2013madison, madison, wi": [
+    43.0802745,
+    -89.4309587
+  ],
+  "southern illinois university edwardsville, edwardsville, il": [
+    38.7941616,
+    -90.0002789
+  ],
+  "california state university, northridge, northridge, ca": [
+    34.2455346,
+    -118.5263221
+  ],
+  "university of copenhagen, copenhagen": [
+    55.6801502,
+    12.572327
   ]
 }
