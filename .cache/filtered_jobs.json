@@ -3200,46 +3200,6 @@
     "date_filtered": "2026-12-16"
   },
   {
-    "id": "f4e89286ac9a10c2",
-    "title": "Director of Clinical Education and Open Rank Faculty Communication Sciences and Disorders",
-    "institution": "Georgia Southern University",
-    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179641629&Title=Director%20of%20Clinical%20Education%20and%20Open%20Rank%20Faculty%20Communication%20Sciences%20and%20Disorders",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: The position is in Communication Sciences and Disorders, which is unrelated to the candidate's core expertise.",
-    "date_filtered": "2026-12-16"
-  },
-  {
-    "id": "c49648eeabb8df22",
-    "title": "Assistant Professor and Director of Curriculum, OTD",
-    "institution": "Hawaii Pacific University",
-    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179641565&Title=Assistant%20Professor%20and%20Director%20of%20Curriculum%2C%20OTD",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: The position is in Occupational Therapy, which is unrelated to the candidate's core expertise.",
-    "date_filtered": "2026-12-16"
-  },
-  {
-    "id": "072f870d725bc1cb",
-    "title": "Assistant Professor Marine and Coastal Biology",
-    "institution": "Georgia Southern University",
-    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179641389&Title=Assistant%20Professor%20Marine%20and%20Coastal%20Biology",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: The position is in Marine and Coastal Biology, which is unrelated to the candidate's core expertise.",
-    "date_filtered": "2026-12-16"
-  },
-  {
-    "id": "fb74d4e43727b0c0",
-    "title": "Assistant Professor, Halq'emeylem",
-    "institution": "University of the Fraser Valley",
-    "link": "https://ca.linkedin.com/jobs/view/assistant-professor-halq-emeylem-at-university-of-the-fraser-valley-4502790940",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: The position is in Indigenous language instruction and linguistics, which is unrelated to the candidate's core expertise.",
-    "date_filtered": "2026-12-16"
-  },
-  {
     "id": "3bd8e436678f89dc",
     "title": "Assistant Professor - Public Health & Community Health Education",
     "institution": "University of Wisconsin-La Crosse",
@@ -3260,16 +3220,6 @@
     "date_filtered": "2026-12-16"
   },
   {
-    "id": "4ed8b256e34c4cfd",
-    "title": "Sr. Sensor to Shooter (StS) Instructor",
-    "institution": "Leidos",
-    "link": "https://kr.linkedin.com/jobs/view/sr-sensor-to-shooter-sts-instructor-at-leidos-4495465055",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: Role is an instructor/training position for military intelligence, not a faculty appointment.",
-    "date_filtered": "2026-12-16"
-  },
-  {
     "id": "7bfb5110a7894081",
     "title": "Associate Professor / Assistant Professor",
     "institution": "Chu Hai College of Higher Education",
@@ -3287,6 +3237,106 @@
     "status": "Filtered (Low Relevance)",
     "fit_score": 2,
     "fit_reason": "The position focuses exclusively on space communications and satellite network infrastructure, lacking any relevance to the candidate's core expertise in transportation and mobility.",
+    "date_filtered": "2026-12-16"
+  },
+  {
+    "id": "c7c1d2e582632699",
+    "title": "Professur f\u00fcr Raumplanung",
+    "institution": "TH K\u00f6ln (Technical University of Cologne)",
+    "link": "https://de.linkedin.com/jobs/view/professur-f%C3%BCr-raumplanung-at-faculty-of-spatial-development-and-infrastructure-systems-4500705236",
+    "status": "Filtered (Non-Faculty)",
+    "fit_score": 5,
+    "fit_reason": "The position is in general spatial planning; while related to urban planning, it lacks a specific primary focus on transportation or transit systems.",
+    "date_filtered": "2026-12-16"
+  },
+  {
+    "id": "70d4d966aa499b19",
+    "title": "Academic Professional Track (Non-Tenure): Open Rank & Title (McAllen Campus)",
+    "institution": "Texas A&M University - McAllen",
+    "link": "http://engineering.academickeys.com/job/gz18a75q/Academic-Professional-Track-NonTenure-Open-Rank--Title-McAllen-Campus",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: The position is in Construction Science focusing on construction engineering and management, which falls outside the candidate's core transportation and urban planning expertise.",
+    "date_filtered": "2026-12-16"
+  },
+  {
+    "id": "7c6d17a428381965",
+    "title": "Assistant or Associate Professor Accounting",
+    "institution": "Georgia Southern University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179642801&Title=Assistant%20or%20Associate%20Professor%20Accounting",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: The position is in Accounting, which is entirely unrelated to the candidate's expertise in transportation engineering and urban planning.",
+    "date_filtered": "2026-12-16"
+  },
+  {
+    "id": "5002c0d81ccbcfa7",
+    "title": "Open Rank Faculty Physician Assistant Studies Program",
+    "institution": "Georgia Southern University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179641945&Title=Open%20Rank%20Faculty%20Physician%20Assistant%20Studies%20Program",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: The position is in Physician Assistant Studies, which is completely outside the candidate's academic and research domain.",
+    "date_filtered": "2026-12-16"
+  },
+  {
+    "id": "f4e89286ac9a10c2",
+    "title": "Director of Clinical Education and Open Rank Faculty Communication Sciences and Disorders",
+    "institution": "Georgia Southern University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179641629&Title=Director%20of%20Clinical%20Education%20and%20Open%20Rank%20Faculty%20Communication%20Sciences%20and%20Disorders",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: The position is in Communication Sciences and Disorders, which is completely unrelated to transportation engineering and urban planning.",
+    "date_filtered": "2026-12-16"
+  },
+  {
+    "id": "c49648eeabb8df22",
+    "title": "Assistant Professor and Director of Curriculum, OTD",
+    "institution": "Hawaii Pacific University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179641565&Title=Assistant%20Professor%20and%20Director%20of%20Curriculum%2C%20OTD",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: The position is in Occupational Therapy, which is entirely outside the candidate's engineering and planning profile.",
+    "date_filtered": "2026-12-16"
+  },
+  {
+    "id": "072f870d725bc1cb",
+    "title": "Assistant Professor Marine and Coastal Biology",
+    "institution": "Georgia Southern University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179641389&Title=Assistant%20Professor%20Marine%20and%20Coastal%20Biology",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: The position is in Marine and Coastal Biology, which falls under environmental and biological sciences rather than the candidate's core fields.",
+    "date_filtered": "2026-12-16"
+  },
+  {
+    "id": "fae89bd7a361d1ff",
+    "title": "Assistant Professor (Lecturer) in Film Production",
+    "institution": "University of Utah, Asia Campus",
+    "link": "https://jobs.chronicle.com/job/38062762/assistant-professor-lecturer-in-the-film/",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Position is focused entirely on film production and media arts education at an overseas campus.",
+    "date_filtered": "2026-12-16"
+  },
+  {
+    "id": "fb74d4e43727b0c0",
+    "title": "Assistant Professor, Halq'em\u00e9ylem",
+    "institution": "University of the Fraser Valley",
+    "link": "https://ca.linkedin.com/jobs/view/assistant-professor-halq-emeylem-at-university-of-the-fraser-valley-4502790940",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Position is dedicated to teaching the Halq'em\u00e9ylem indigenous language and studies, which is entirely outside the candidate's technical profile.",
+    "date_filtered": "2026-12-16"
+  },
+  {
+    "id": "4ed8b256e34c4cfd",
+    "title": "Sr. Sensor to Shooter (StS) Instructor",
+    "institution": "Leidos",
+    "link": "https://kr.linkedin.com/jobs/view/sr-sensor-to-shooter-sts-instructor-at-leidos-4495465055",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Non-faculty instructional and staff training role for military intelligence systems.",
     "date_filtered": "2026-12-16"
   }
 ]
