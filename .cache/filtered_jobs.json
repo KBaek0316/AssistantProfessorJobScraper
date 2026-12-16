@@ -3120,14 +3120,144 @@
     "date_filtered": "2026-12-14"
   },
   {
-    "id": "d90fe6a39d4edc30",
-    "title": "2627-128 (b) - Faculty, Marine Engineering - Strait Area Campus",
-    "institution": "Nova Scotia Community College - NSCC",
-    "link": "https://ca.linkedin.com/jobs/view/2627-128-b-faculty-marine-engineering-strait-area-campus-at-nova-scotia-community-college-nscc-4498826480",
+    "id": "e57575adb8d0390c",
+    "title": "Assistant Professor or Associate Professor in Forensic Nursing",
+    "institution": "Arabian Gulf University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179641911&Title=Assistant%20Professor%20or%20Associate%20Professor%20in%20Forensic%20Nursing",
+    "status": "Filtered (Location Outside Scope)",
+    "fit_score": null,
+    "fit_reason": "",
+    "date_filtered": "2026-12-16"
+  },
+  {
+    "id": "08ec71484f44077b",
+    "title": "Assistant Professor or Associate Professor in Community Nursing",
+    "institution": "Arabian Gulf University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179641910&Title=Assistant%20Professor%20or%20Associate%20Professor%20in%20Community%20Nursing",
+    "status": "Filtered (Location Outside Scope)",
+    "fit_score": null,
+    "fit_reason": "",
+    "date_filtered": "2026-12-16"
+  },
+  {
+    "id": "1a2fc23aedaec529",
+    "title": "Assistant Professor or Associate Professor in Medical and Surgical Nursing",
+    "institution": "Arabian Gulf University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179641909&Title=Assistant%20Professor%20or%20Associate%20Professor%20in%20Medical%20and%20Surgical%20Nursing",
+    "status": "Filtered (Location Outside Scope)",
+    "fit_score": null,
+    "fit_reason": "",
+    "date_filtered": "2026-12-16"
+  },
+  {
+    "id": "a386090145fae8a3",
+    "title": "Assistant Professor or Associate Professor in Psychiatry Nursing",
+    "institution": "Arabian Gulf University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179641908&Title=Assistant%20Professor%20or%20Associate%20Professor%20in%20Psychiatry%20Nursing",
+    "status": "Filtered (Location Outside Scope)",
+    "fit_score": null,
+    "fit_reason": "",
+    "date_filtered": "2026-12-16"
+  },
+  {
+    "id": "09b9e5d9e86b6b9d",
+    "title": "Assistant Professor or Associate Professor in Nursing Management",
+    "institution": "Arabian Gulf University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179641907&Title=Assistant%20Professor%20or%20Associate%20Professor%20in%20Nursing%20Management",
+    "status": "Filtered (Location Outside Scope)",
+    "fit_score": null,
+    "fit_reason": "",
+    "date_filtered": "2026-12-16"
+  },
+  {
+    "id": "63a9251063cb2470",
+    "title": "Assistant or Associate Professor Accounting",
+    "institution": "Georgia Southern University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179642800&Title=Assistant%20or%20Associate%20Professor%20Accounting",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Accounting is unrelated to Transportation Engineering.",
+    "date_filtered": "2026-12-16"
+  },
+  {
+    "id": "e0452b18ba7acb9d",
+    "title": "Assistant Professor Finance",
+    "institution": "Georgia Southern University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179642799&Title=Assistant%20Professor%20Finance",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Finance is unrelated to Transportation Engineering.",
+    "date_filtered": "2026-12-16"
+  },
+  {
+    "id": "1ad2bbdab12e06d6",
+    "title": "Director of Clinical Education and Open Rank Faculty Physician Assistant Studies Program",
+    "institution": "Georgia Southern University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179641944&Title=Director%20of%20Clinical%20Education%20and%20Open%20Rank%20Faculty%20Physician%20Assistant%20Studies%20Program",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Physician Assistant studies is unrelated to Transportation Engineering.",
+    "date_filtered": "2026-12-16"
+  },
+  {
+    "id": "f4e89286ac9a10c2",
+    "title": "Director of Clinical Education and Open Rank Faculty Communication Sciences and Disorders",
+    "institution": "Georgia Southern University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179641629&Title=Director%20of%20Clinical%20Education%20and%20Open%20Rank%20Faculty%20Communication%20Sciences%20and%20Disorders",
     "status": "Filtered (Non-Faculty / Seniority)",
     "fit_score": 1,
-    "fit_reason": "Screened out: Marine engineering vocational instruction role rather than a university faculty appointment.",
-    "date_filtered": "2026-12-14"
+    "fit_reason": "Screened out: The position is in Communication Sciences and Disorders, which is unrelated to the candidate's core expertise.",
+    "date_filtered": "2026-12-16"
+  },
+  {
+    "id": "c49648eeabb8df22",
+    "title": "Assistant Professor and Director of Curriculum, OTD",
+    "institution": "Hawaii Pacific University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179641565&Title=Assistant%20Professor%20and%20Director%20of%20Curriculum%2C%20OTD",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: The position is in Occupational Therapy, which is unrelated to the candidate's core expertise.",
+    "date_filtered": "2026-12-16"
+  },
+  {
+    "id": "072f870d725bc1cb",
+    "title": "Assistant Professor Marine and Coastal Biology",
+    "institution": "Georgia Southern University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179641389&Title=Assistant%20Professor%20Marine%20and%20Coastal%20Biology",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: The position is in Marine and Coastal Biology, which is unrelated to the candidate's core expertise.",
+    "date_filtered": "2026-12-16"
+  },
+  {
+    "id": "fb74d4e43727b0c0",
+    "title": "Assistant Professor, Halq'emeylem",
+    "institution": "University of the Fraser Valley",
+    "link": "https://ca.linkedin.com/jobs/view/assistant-professor-halq-emeylem-at-university-of-the-fraser-valley-4502790940",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: The position is in Indigenous language instruction and linguistics, which is unrelated to the candidate's core expertise.",
+    "date_filtered": "2026-12-16"
+  },
+  {
+    "id": "3bd8e436678f89dc",
+    "title": "Assistant Professor - Public Health & Community Health Education",
+    "institution": "University of Wisconsin-La Crosse",
+    "link": "https://www.linkedin.com/jobs/view/assistant-professor-public-health-community-health-education-at-university-of-wisconsin-la-crosse-4466594394",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "The position is in Public Health & Community Health Education, which is entirely outside the candidate's core field of transportation engineering.",
+    "date_filtered": "2026-12-16"
+  },
+  {
+    "id": "f9163f39c727843a",
+    "title": "Assistant Professor in Migration, Development, & Humanitarianism",
+    "institution": "University of South Carolina",
+    "link": "https://www.linkedin.com/jobs/view/assistant-professor-in-migration-development-humanitarianism-at-university-of-south-carolina-4501090598",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "The position is in Migration, Development, & Humanitarianism, lacking any overlap with transportation engineering or mobility research.",
+    "date_filtered": "2026-12-16"
   },
   {
     "id": "4ed8b256e34c4cfd",
@@ -3136,7 +3266,27 @@
     "link": "https://kr.linkedin.com/jobs/view/sr-sensor-to-shooter-sts-instructor-at-leidos-4495465055",
     "status": "Filtered (Non-Faculty / Seniority)",
     "fit_score": 1,
-    "fit_reason": "Screened out: Non-faculty instructional and staff training position.",
-    "date_filtered": "2026-12-14"
+    "fit_reason": "Screened out: Role is an instructor/training position for military intelligence, not a faculty appointment.",
+    "date_filtered": "2026-12-16"
+  },
+  {
+    "id": "7bfb5110a7894081",
+    "title": "Associate Professor / Assistant Professor",
+    "institution": "Chu Hai College of Higher Education",
+    "link": "https://hk.linkedin.com/jobs/view/associate-professor-assistant-professor-managerial-economics-at-chu-hai-college-of-higher-education-4497795587",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "The position is in Managerial Economics and Marketing, which does not align with the candidate's transportation engineering research.",
+    "date_filtered": "2026-12-16"
+  },
+  {
+    "id": "04e1c44d1eeea4ae",
+    "title": "Assistant, Associate or Full Professor in Intelligent Space Communications and Computation",
+    "institution": "Northeastern University London",
+    "link": "https://www.jobs.ac.uk/job/DTZ007/assistant-associate-or-full-professor-in-intelligent-space-communications-and-computation",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "The position focuses exclusively on space communications and satellite network infrastructure, lacking any relevance to the candidate's core expertise in transportation and mobility.",
+    "date_filtered": "2026-12-16"
   }
 ]
