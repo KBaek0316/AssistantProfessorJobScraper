@@ -1482,5 +1482,25 @@
   "cologne, germany": [
     50.938361,
     6.959974
+  ],
+  "university of canterbury, christchurch, new zealand": [
+    -43.5231789,
+    172.5804299
+  ],
+  "texas a&m university, galveston, tx": [
+    29.3166999,
+    -94.8187261
+  ],
+  "california state university, fullerton, fullerton, ca": [
+    33.8830939,
+    -117.8852152
+  ],
+  "alfred university, alfred, ny": [
+    42.255862,
+    -77.7857087
+  ],
+  "university of miami, coral gables, fl": [
+    25.7172725,
+    -80.2787069
   ]
 }

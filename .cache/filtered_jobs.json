@@ -3330,13 +3330,193 @@
     "date_filtered": "2026-12-16"
   },
   {
-    "id": "4ed8b256e34c4cfd",
-    "title": "Sr. Sensor to Shooter (StS) Instructor",
-    "institution": "Leidos",
-    "link": "https://kr.linkedin.com/jobs/view/sr-sensor-to-shooter-sts-instructor-at-leidos-4495465055",
+    "id": "85897e129d86fd80",
+    "title": "Assistant Professor of Aerospace Engineering",
+    "institution": "University of Missouri-Columbia",
+    "link": "https://www.linkedin.com/jobs/view/assistant-professor-of-aerospace-engineering-at-university-of-missouri-columbia-4484117284",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Screened out: The position is in Mechanical and Aerospace Engineering focusing on aerodynamics and flight mechanics, which falls under non-matching subfields.",
+    "date_filtered": "2026-12-17"
+  },
+  {
+    "id": "8c6cb4f054962a65",
+    "title": "Open Rank Full-Time Tenure Track, Department of Chemical Engineering",
+    "institution": "University of Washington",
+    "link": "http://engineering.academickeys.com/job/8m0il459/Open-Rank-FullTime-Tenure-Track-Department-of-Chemical-Engineering",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Screened out due to irrelevant department and technical subfield in Chemical Engineering.",
+    "date_filtered": "2026-12-17"
+  },
+  {
+    "id": "23a3033e5b8bb053",
+    "title": "Assistant Professor, Art",
+    "institution": "San Bernardino Community College District",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179644206&Title=Assistant%20Professor%2C%20Art",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out due to completely irrelevant field in Art.",
+    "date_filtered": "2026-12-17"
+  },
+  {
+    "id": "16bbf0be93f9d70e",
+    "title": "Assistant/Associate Professor of Nursing",
+    "institution": "Indiana State University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179644054&Title=Assistant%2FAssociate%20Professor%20of%20Nursing",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out due to completely irrelevant field in Nursing.",
+    "date_filtered": "2026-12-17"
+  },
+  {
+    "id": "b0e96a8a95d0d3e1",
+    "title": "Assistant Professor of Instruction or Practice - College of Sciences, Biology, Health, and the Environment",
+    "institution": "University of Texas at San Antonio",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179643879&Title=Assistant%20Professor%20of%20Instruction%20or%20Practice%20%2D%20College%20of%20Sciences%2C%20Biology%2C%20Health%2C%20and%20the%20Environment",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out due to irrelevant field in Biology and Environmental Science without transportation focus.",
+    "date_filtered": "2026-12-17"
+  },
+  {
+    "id": "f572a47429d1d64f",
+    "title": "Tenure-Track Associate Professor/Assistant Professor in Culture, Social Inequality and Digital Society in the Department of Sociology",
+    "institution": "University of Hong Kong",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179643478&Title=Tenure%2DTrack%20Associate%20Professor%2FAssistant%20Professor%20in%20Culture%2C%20Social%20Inequality%20and%20Digital%20Society%20in%20the%20Department%20of%20Sociology",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Screened out due to irrelevant field in Sociology.",
+    "date_filtered": "2026-12-17"
+  },
+  {
+    "id": "f771d13cd4c2b137",
+    "title": "Assistant Professor of Finance",
+    "institution": "California State University, San Marcos",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179642052&Title=Assistant%20Professor%20of%20Finance",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: The position is in Finance, which is completely unrelated to the candidate's core field of Transportation Engineering.",
+    "date_filtered": "2026-12-17"
+  },
+  {
+    "id": "2b0182a39aec9c12",
+    "title": "Assistant Professor of Management",
+    "institution": "Marist University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179640466&Title=Assistant%20Professor%20of%20Management",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: The position is in Management, which has no overlap with transportation engineering or travel behavior modeling.",
+    "date_filtered": "2026-12-17"
+  },
+  {
+    "id": "d44ea0c7b0db28a2",
+    "title": "Assistant Professor - Rhetoric & Writing Studies",
+    "institution": "East Texas A&M University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179638361&Title=Assistant%20Professor%20%2D%20Rhetoric%20%26%20Writing%20Studies",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: The position is in Rhetoric & Writing Studies, which is entirely outside the candidate's technical engineering and planning profile.",
+    "date_filtered": "2026-12-17"
+  },
+  {
+    "id": "a3a0c935dc326ea7",
+    "title": "Liberal Studies - Mathematics Education or Social Science/Studies Education - Assistant Professor",
+    "institution": "California State University, Fresno",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179637633&Title=Liberal%20Studies%20%2D%20Mathematics%20Education%20or%20Social%20Science%2FStudies%20Education%20%2D%20Assistant%20Professor",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: The position is in Mathematics Education or Social Science Education, which is irrelevant to transportation engineering and planning.",
+    "date_filtered": "2026-12-17"
+  },
+  {
+    "id": "b47e24687bae77f0",
+    "title": "Assistant Professor - Biology (Organismal / Evolutionary Biology)",
+    "institution": "Farmingdale State College",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179636297&Title=Assistant%20Professor%20%2D%20Biology%20%28Organismal%20%2F%20Evolutionary%20Biology%29",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: The position is in Organismal and Evolutionary Biology, which is outside the candidate's engineering expertise.",
+    "date_filtered": "2026-12-17"
+  },
+  {
+    "id": "518aec2da4f186dd",
+    "title": "Faculty in Business, MBA Disciplinary Lead",
+    "institution": "Fresno Pacific University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179634895&Title=Faculty%20in%20Business%2C%20MBA%20Disciplinary%20Lead",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: The position is in Business Administration and MBA leadership, lacking any connection to transportation engineering or demand modeling.",
+    "date_filtered": "2026-12-17"
+  },
+  {
+    "id": "5e528621d9f569df",
+    "title": "Assistant Professor of Spanish and Media Studies",
+    "institution": "Indiana State University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179634458&Title=Assistant%20Professor%20of%20Spanish%20and%20Media%20Studies",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: The position is in Spanish and Media Studies, which is entirely outside the candidate's technical profile.",
+    "date_filtered": "2026-12-17"
+  },
+  {
+    "id": "532fd8a950f33a6b",
+    "title": "Assistant/Associate Professor - Physician Assistant Program",
+    "institution": "Indiana State University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179634372&Title=Assistant%2FAssociate%20Professor%20%2D%20Physician%20Assistant%20Program",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: The position is in a Physician Assistant Program, which is completely irrelevant to transportation engineering and planning.",
+    "date_filtered": "2026-12-17"
+  },
+  {
+    "id": "d3190bd4f47de673",
+    "title": "Assistant Professor - History, Politics, & Geography (Public Administration)",
+    "institution": "Farmingdale State College",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179633948&Title=Assistant%20Professor%20%2D%20History%2C%20Politics%2C%20%26%20Geography%20%28Public%20Administration%29",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: The position is in History, Politics, and Geography focusing on Public Administration, which is completely irrelevant to transportation engineering and systems.",
+    "date_filtered": "2026-12-17"
+  },
+  {
+    "id": "419b7209d8e31ae5",
+    "title": "Assistant Professor of Safety Management",
+    "institution": "Indiana State University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179632542&Title=Assistant%20Professor%20of%20Safety%20Management",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: The position is in Safety Management, which is unrelated to transportation engineering, demand modeling, or mobility systems.",
+    "date_filtered": "2026-12-17"
+  },
+  {
+    "id": "aa104b9a147e040e",
+    "title": "Tenured/Tenure-Track Faculty Position in Aerospace Science and Engineering",
+    "institution": "University of Miami",
+    "link": "https://www.linkedin.com/jobs/view/coe-mechanical-aerospace-assistant-or-assoc-professor-at-university-of-miami-health-system-4503423549",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Screened out: Aerospace Science and Engineering faculty position in Mechanical and Aerospace Engineering is outside the candidate's core transportation engineering expertise.",
+    "date_filtered": "2026-12-17"
+  },
+  {
+    "id": "3a9c3fe751314e53",
+    "title": "Professor/Associate Professor/Assistant Professor in Creative Industries",
+    "institution": "Lingnan University",
+    "link": "https://hk.linkedin.com/jobs/view/professor-associate-professor-assistant-professor-in-creative-industries-at-lingnan-university-4501626680",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "The position is focused on digital arts and creative industries, which is outside the scope of transportation engineering and urban planning mobility research.",
+    "date_filtered": "2026-12-17"
+  },
+  {
+    "id": "c83d487b6b56bd1d",
+    "title": "Assistant Professor - Planning and Landscape Architecture Notice of Filing",
+    "institution": "UW-Madison College of Letters & Science",
+    "link": "https://www.linkedin.com/jobs/view/assistant-professor-planning-and-landscape-architecture-notice-of-filing-at-uw-madison-college-of-letters-science-4503282557",
     "status": "Filtered (Non-Faculty / Seniority)",
     "fit_score": 1,
-    "fit_reason": "Screened out: Non-faculty instructional and staff training role for military intelligence systems.",
-    "date_filtered": "2026-12-16"
+    "fit_reason": "The position has been filled and is listed solely for legal compliance purposes.",
+    "date_filtered": "2026-12-17"
   }
 ]
