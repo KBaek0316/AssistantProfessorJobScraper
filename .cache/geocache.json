@@ -1502,5 +1502,29 @@
   "university of miami, coral gables, fl": [
     25.7172725,
     -80.2787069
+  ],
+  "union college, schenectady, ny": [
+    42.8175752,
+    -73.9283917
+  ],
+  "university of guelph, guelph, on": [
+    43.5327864,
+    -80.2249974
+  ],
+  "eindhoven university of technology, eindhoven, netherlands": [
+    51.4486602,
+    5.4903996
+  ],
+  "northern alberta institute of technology, edmonton, alberta": [
+    53.5700694,
+    -113.5017374
+  ],
+  "university of wisconsin-madison, madison, wi": [
+    43.0802745,
+    -89.4309587
+  ],
+  "california polytechnic state university-san luis obispo, san luis obispo, ca": [
+    35.3074623,
+    -120.6646483
   ]
 }

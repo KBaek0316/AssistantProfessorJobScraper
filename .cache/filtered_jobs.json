@@ -3510,13 +3510,93 @@
     "date_filtered": "2026-12-17"
   },
   {
-    "id": "c83d487b6b56bd1d",
-    "title": "Assistant Professor - Planning and Landscape Architecture Notice of Filing",
-    "institution": "UW-Madison College of Letters & Science",
-    "link": "https://www.linkedin.com/jobs/view/assistant-professor-planning-and-landscape-architecture-notice-of-filing-at-uw-madison-college-of-letters-science-4503282557",
+    "id": "3a6042d6d197bad6",
+    "title": "Assistant Professor in Electrical Engineering",
+    "institution": "Florida Atlantic University",
+    "link": "http://engineering.academickeys.com/job/c4yn7pbu/Assistant-Professor-Position-in-Electrical-Engineering",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This Electrical Engineering and Computer Science position focuses exclusively on semiconductors and advanced microelectronics, which is completely unrelated to transportation engineering or planning.",
+    "date_filtered": "2026-12-18"
+  },
+  {
+    "id": "746d397f1e9ab1d2",
+    "title": "Teaching Assistant Professor or Teaching Associate Professor of Metallurgical and Materials Engineering",
+    "institution": "Colorado School of Mines",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179644518&Title=Teaching%20Faculty%20in%20the%20George%20S%2E%20Ansell%20Department%20of%20Metallurgical%20and%20Materials%20Engineering",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This teaching-track appointment in Metallurgical and Materials Engineering focuses on metallurgy, mineral processing, and ceramics, which has no overlap with transportation engineering or planning.",
+    "date_filtered": "2026-12-18"
+  },
+  {
+    "id": "9f631bc9809adcfa",
+    "title": "Assistant Professor (Aviation Management)",
+    "institution": "Eastern Michigan University",
+    "link": "https://www.linkedin.com/jobs/view/assistant-professor-aviation-management-at-eastern-michigan-university-4503744492",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "This Aviation Management Technology role emphasizes airline business operations, aviation law, insurance, and regulatory compliance rather than transportation engineering, travel demand modeling, or transit planning.",
+    "date_filtered": "2026-12-18"
+  },
+  {
+    "id": "8d586db639b292b3",
+    "title": "Assistant Professor, Operations and Supply Chain Management",
+    "institution": "California State University, Fullerton",
+    "link": "https://www.linkedin.com/jobs/view/assistant-professor-operations-and-supply-chain-management-at-california-state-university-fullerton-4460906132",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "This business school search in Operations and Supply Chain Management focuses on commercial operations rather than civil transportation engineering, public transit, or passenger travel behavior.",
+    "date_filtered": "2026-12-18"
+  },
+  {
+    "id": "1a5b60397a55b88e",
+    "title": "Assistant or Associate Professor in Radio Frequency Systems and Electromagnetic Resilience",
+    "institution": "University of Alberta",
+    "link": "https://ca.linkedin.com/jobs/view/assistant-or-associate-professor-in-radio-frequency-systems-and-electromagnetic-resilience-at-university-of-alberta-4503750018",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Radio frequency systems and electromagnetic resilience are unrelated to transportation engineering, and detailed specialization requirements were unavailable in the posting snippet.",
+    "date_filtered": "2026-12-18"
+  },
+  {
+    "id": "9b6fb928277c1942",
+    "title": "Airbus Synthetic Flight Instructor (SFI)",
+    "institution": "Airbus",
+    "link": "https://kr.linkedin.com/jobs/view/airbus-synthetic-flight-instructor-sfi-at-airbus-4192389555",
     "status": "Filtered (Non-Faculty / Seniority)",
     "fit_score": 1,
-    "fit_reason": "The position has been filled and is listed solely for legal compliance purposes.",
-    "date_filtered": "2026-12-17"
+    "fit_reason": "This is a flight training instruction role rather than a university tenure-track faculty position.",
+    "date_filtered": "2026-12-18"
+  },
+  {
+    "id": "3ec4840688af2db3",
+    "title": "Flight Simulator Instructor A320 / B737-EN",
+    "institution": "CAE",
+    "link": "https://kr.linkedin.com/jobs/view/flight-simulator-instructor-a320-b737-en-at-cae-4411538607",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "This is a flight simulator instructor position focused on pilot training, not an academic tenure-track faculty appointment.",
+    "date_filtered": "2026-12-18"
+  },
+  {
+    "id": "dd8e37c8ac8dd033",
+    "title": "Assistant Professor in the areas of Motor Control, Motor Learning",
+    "institution": "California State University, Fullerton",
+    "link": "https://www.linkedin.com/jobs/view/assistant-professor-in-the-areas-of-motor-control-motor-learning-at-california-state-university-fullerton-4432681893",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "The role is in Kinesiology focused on motor control and human movement, which is irrelevant to the candidate's Transportation Engineering profile.",
+    "date_filtered": "2026-12-18"
+  },
+  {
+    "id": "4567b275795057af",
+    "title": "Lecturer/Senior Lecturer in Electronic Engineering",
+    "institution": "University of Strathclyde",
+    "link": "https://www.jobs.ac.uk/job/DTZ972/lecturer-senior-lecturer-in-electronic-engineering-877574",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "This position is focused on Computer and Electronic Engineering, which does not align with the candidate's research profile in transportation engineering and travel behavior modeling.",
+    "date_filtered": "2026-12-18"
   }
 ]
