@@ -3560,26 +3560,6 @@
     "date_filtered": "2026-12-18"
   },
   {
-    "id": "9b6fb928277c1942",
-    "title": "Airbus Synthetic Flight Instructor (SFI)",
-    "institution": "Airbus",
-    "link": "https://kr.linkedin.com/jobs/view/airbus-synthetic-flight-instructor-sfi-at-airbus-4192389555",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "This is a flight training instruction role rather than a university tenure-track faculty position.",
-    "date_filtered": "2026-12-18"
-  },
-  {
-    "id": "3ec4840688af2db3",
-    "title": "Flight Simulator Instructor A320 / B737-EN",
-    "institution": "CAE",
-    "link": "https://kr.linkedin.com/jobs/view/flight-simulator-instructor-a320-b737-en-at-cae-4411538607",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "This is a flight simulator instructor position focused on pilot training, not an academic tenure-track faculty appointment.",
-    "date_filtered": "2026-12-18"
-  },
-  {
     "id": "dd8e37c8ac8dd033",
     "title": "Assistant Professor in the areas of Motor Control, Motor Learning",
     "institution": "California State University, Fullerton",
@@ -3598,5 +3578,205 @@
     "fit_score": 2,
     "fit_reason": "This position is focused on Computer and Electronic Engineering, which does not align with the candidate's research profile in transportation engineering and travel behavior modeling.",
     "date_filtered": "2026-12-18"
+  },
+  {
+    "id": "c1ffe08d59355d3e",
+    "title": "Open Rank Tenured/Tenure-Track Faculty Position in Robotics",
+    "institution": "Indiana University Bloomington",
+    "link": "https://www.linkedin.com/jobs/view/open-rank-tenured-tenure-track-faculty-position-in-robotics-at-indiana-university-4503229446",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Poor fit as a Robotics faculty search focused on physical embodied systems, humanoid control, wearable robots, and human-robot interaction without a transportation systems or travel behavior focus.",
+    "date_filtered": "2026-12-19"
+  },
+  {
+    "id": "e67c1dbe14a3daa3",
+    "title": "Academic Professional Track (Non-Tenure): Open Rank & Title (College Station Campus)",
+    "institution": "Texas A&M University - College Station",
+    "link": "http://engineering.academickeys.com/job/1hmgl6r0/Assistant-Professor-NonTenure-Track-in-Mechanical-and-Aerospace-Engineering",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "The posting body is for a non-tenure-track faculty position in Construction Science (Construction Engineering and Management), which is explicitly an irrelevant non-matching subfield for the candidate.",
+    "date_filtered": "2026-12-19"
+  },
+  {
+    "id": "d38794f3c97afb3e",
+    "title": "Assistant/Associate/Full Teaching Professor in the School of Criminology and Criminal Justice",
+    "institution": "Northeastern University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179646968&Title=Assistant%2FAssociate%2FFull%20Teaching%20Professor%20in%20the%20School%20of%20Criminology%20and%20Criminal%20Justice",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This teaching faculty role in Criminology and Criminal Justice focuses on security and law, which is completely unrelated to transportation engineering or urban planning.",
+    "date_filtered": "2026-12-19"
+  },
+  {
+    "id": "4ba8c6bb4d3413fd",
+    "title": "Assistant Professor - Battery Engineering and Recycling",
+    "institution": "University of North Carolina at Charlotte",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179646456&Title=Assistant%20Professor%20%2D%20Battery%20Engineering%20and%20Recycling",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "The position seeks specialists in battery electrochemistry, materials, and recycling within Mechanical Engineering and Energy, rather than civil/transportation systems engineering or travel behavior.",
+    "date_filtered": "2026-12-19"
+  },
+  {
+    "id": "978ff90782be22e0",
+    "title": "Advanced Manufacturing Electrical Systems Full-Time Assistant Teaching Professor",
+    "institution": "University of Arkansas - Pulaski Technical College",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179646220&Title=Advanced%20Manufacturing%20Electrical%20Systems%20Full%2DTime%20Assistant%20Teaching%20Professor",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This community college teaching role focuses on basic electrical circuits, PLCs, and advanced manufacturing trades, which is completely unrelated to the candidate's research profile.",
+    "date_filtered": "2026-12-19"
+  },
+  {
+    "id": "d64c1abbaff21617",
+    "title": "Assistant Teaching Professor of Mathematics and Statistics",
+    "institution": "University of Missouri - St. Louis",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179645995&Title=Assistant%20Teaching%20Professor%20of%20Mathematics%20and%20Statistics",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This teaching-focused position in Mathematics and Statistics falls outside transportation engineering and urban planning, and the full job description is unavailable.",
+    "date_filtered": "2026-12-19"
+  },
+  {
+    "id": "b7b6907ceb544a35",
+    "title": "Clinical Assistant Professor, Clinical Associate Professor, Assistant Professor, Associate Professor",
+    "institution": "East Carolina University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179645695&Title=Clinical%20Assistant%20Professor%2C%20Clinical%20Associate%20Professor%2C%20Assistant%20Professor%2C%20Associate%20Professor",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This faculty search is in Veterinary Medicine, a clinical health field completely unrelated to transportation engineering or urban planning.",
+    "date_filtered": "2026-12-19"
+  },
+  {
+    "id": "1252949432aadd55",
+    "title": "Clinical Assistant Professor of Nursing",
+    "institution": "Indiana University South Bend",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179645225&Title=Clinical%20Assistant%20Professor%20of%20Nursing",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This clinical faculty position in Nursing is completely unrelated to transportation engineering and urban planning.",
+    "date_filtered": "2026-12-19"
+  },
+  {
+    "id": "3da31c859a742660",
+    "title": "Open Rank Tenure Track Faculty Member - Precision Nutrition",
+    "institution": "University of Massachusetts Lowell",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179644840&Title=Open%20Rank%20Tenure%20Track%20Faculty%20Member%20%2D%20Precision%20Nutrition",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This tenure-track faculty position in Precision Nutrition and Dietetics is completely unrelated to transportation engineering and urban planning.",
+    "date_filtered": "2026-12-19"
+  },
+  {
+    "id": "ad15dc17876c9cf6",
+    "title": "Assistant Professor of Africana Studies",
+    "institution": "Wellesley College",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179494688&Title=Assistant%20Professor%20of%20Africana%20Studies",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Position is in Africana Studies and Ethnic & Multicultural Studies, which is completely unrelated to the candidate's expertise in transportation engineering and urban planning.",
+    "date_filtered": "2026-12-19"
+  },
+  {
+    "id": "c334f02bed7aadd0",
+    "title": "Assistant Professor (Aviation Flight)",
+    "institution": "Eastern Michigan University",
+    "link": "https://www.linkedin.com/jobs/view/assistant-professor-aviation-flight-at-eastern-michigan-university-4503797736",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Position focuses on FAA Part 141 pilot flight training and aviation flight instruction, which is unrelated to the candidate's civil/transportation engineering and travel behavior research.",
+    "date_filtered": "2026-12-19"
+  },
+  {
+    "id": "464a3ceb9125b8f9",
+    "title": "Assistant Professor, Aviation",
+    "institution": "Mount Royal University",
+    "link": "https://ca.linkedin.com/jobs/view/assistant-professor-aviation-at-mount-royal-university-4504114475",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Business school teaching position focused on undergraduate aviation management, air cargo logistics, and pilot training support rather than multimodal passenger transportation engineering or travel behavior.",
+    "date_filtered": "2026-12-19"
+  },
+  {
+    "id": "9b6fb928277c1942",
+    "title": "Airbus Synthetic Flight Instructor (SFI)",
+    "institution": "Airbus",
+    "link": "https://kr.linkedin.com/jobs/view/airbus-synthetic-flight-instructor-sfi-at-airbus-4192389555",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Corporate airline simulator instructor position at Airbus rather than an academic faculty appointment, requiring an ATPL and commercial jet pilot-in-command experience.",
+    "date_filtered": "2026-12-19"
+  },
+  {
+    "id": "3ec4840688af2db3",
+    "title": "Flight Simulator Instructor A320 / B737-EN",
+    "institution": "CAE",
+    "link": "https://kr.linkedin.com/jobs/view/flight-simulator-instructor-a320-b737-en-at-cae-4411538607",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Industry flight simulator instructor role at CAE rather than a university faculty position, requiring commercial pilot licenses and flight hours.",
+    "date_filtered": "2026-12-19"
+  },
+  {
+    "id": "1ced6cf63de28801",
+    "title": "Assistant/Associate Professor of Naval Architecture and Marine Engineering",
+    "institution": "California Polytechnic State University, Solano Campus (Cal Poly Maritime Academy)",
+    "link": "https://www.linkedin.com/jobs/view/assistant-associate-professor-of-naval-architecture-and-marine-engineering-ay-27-28-at-cal-poly-maritime-academy-4479060778",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Poor technical fit because this Naval Architecture and Marine Engineering role focuses on ship design, hydrodynamics, marine structures, and marine robotics rather than surface transportation engineering or urban planning.",
+    "date_filtered": "2026-12-19"
+  },
+  {
+    "id": "270fbc9609cb62a4",
+    "title": "Assistant/Associate Professor of Aerospace Engineering",
+    "institution": "California Polytechnic State University, San Luis Obispo",
+    "link": "https://www.linkedin.com/jobs/view/associate-assistant-professor-aerospace-engineering-ay-27-28-at-california-polytechnic-state-university-san-luis-obispo-4438905873",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Poor fit because this Aerospace Engineering position focuses on aircraft flight dynamics, stability and control, and guidance/navigation/control, which falls outside the candidate's surface transportation and urban planning expertise.",
+    "date_filtered": "2026-12-19"
+  },
+  {
+    "id": "6ff5ebc5c3644f82",
+    "title": "Assistant Professor of Civil and Environmental Engineering (Geotechnical Engineering)",
+    "institution": "California State University, Fullerton",
+    "link": "https://www.linkedin.com/jobs/view/assistant-professor-of-civil-environmental-engineering-at-california-state-university-fullerton-4461372613",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Screened as low fit because this Civil and Environmental Engineering search is specifically dedicated to Geotechnical Engineering, an irrelevant subfield with no transportation systems or travel behavior overlap.",
+    "date_filtered": "2026-12-19"
+  },
+  {
+    "id": "694dd4bbdeca7314",
+    "title": "Assistant/Associate Professor in Reactive Flow Modelling and Characterisation",
+    "institution": "Delft University of Technology",
+    "link": "https://nl.linkedin.com/jobs/view/assistant-associate-professor-in-reactive-flow-modelling-and-characterisation-at-delft-university-of-technology-4504133075",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Irrelevant subfield focusing on hydrothermal fluid-rock interactions, subsurface geochemistry, and mineral resource extraction rather than transportation engineering or urban planning.",
+    "date_filtered": "2026-12-19"
+  },
+  {
+    "id": "bbb2a1bb49b79ad4",
+    "title": "Assistant/Associate Professor of Sport and Health Science",
+    "institution": "Life University",
+    "link": "https://www.linkedin.com/jobs/view/ft-faculty-sports-health-science-at-life-university-4503310218",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Completely unrelated discipline seeking expertise in kinesiology, biomechanics, and exercise physiology rather than transportation engineering or urban planning.",
+    "date_filtered": "2026-12-19"
+  },
+  {
+    "id": "365b695411f26363",
+    "title": "Ecological Risk Assessment and Management Faculty",
+    "institution": "Morgan State University",
+    "link": "https://www.linkedin.com/jobs/view/ecological-risk-assessment-and-management-faculty-at-morgan-state-university-4487536775",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "The role focuses on ecological risk assessment, environmental toxicology, and environmental chemistry, which fall under non-matching subfields with no alignment to transportation engineering or urban mobility.",
+    "date_filtered": "2026-12-19"
   }
 ]
