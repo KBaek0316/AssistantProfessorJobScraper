@@ -1530,5 +1530,13 @@
   "seton hall university, south orange, nj": [
     40.7433314,
     -74.2468921
+  ],
+  "university of toronto, toronto, on": [
+    43.6629,
+    -79.3957
+  ],
+  "morgan state university, baltimore, md": [
+    39.3446663,
+    -76.5836094
   ]
 }

@@ -3700,26 +3700,6 @@
     "date_filtered": "2026-12-19"
   },
   {
-    "id": "9b6fb928277c1942",
-    "title": "Airbus Synthetic Flight Instructor (SFI)",
-    "institution": "Airbus",
-    "link": "https://kr.linkedin.com/jobs/view/airbus-synthetic-flight-instructor-sfi-at-airbus-4192389555",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: Corporate airline simulator instructor position at Airbus rather than an academic faculty appointment, requiring an ATPL and commercial jet pilot-in-command experience.",
-    "date_filtered": "2026-12-19"
-  },
-  {
-    "id": "3ec4840688af2db3",
-    "title": "Flight Simulator Instructor A320 / B737-EN",
-    "institution": "CAE",
-    "link": "https://kr.linkedin.com/jobs/view/flight-simulator-instructor-a320-b737-en-at-cae-4411538607",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: Industry flight simulator instructor role at CAE rather than a university faculty position, requiring commercial pilot licenses and flight hours.",
-    "date_filtered": "2026-12-19"
-  },
-  {
     "id": "1ced6cf63de28801",
     "title": "Assistant/Associate Professor of Naval Architecture and Marine Engineering",
     "institution": "California Polytechnic State University, Solano Campus (Cal Poly Maritime Academy)",
@@ -3778,5 +3758,55 @@
     "fit_score": 2,
     "fit_reason": "The role focuses on ecological risk assessment, environmental toxicology, and environmental chemistry, which fall under non-matching subfields with no alignment to transportation engineering or urban mobility.",
     "date_filtered": "2026-12-19"
+  },
+  {
+    "id": "7ca0f820af7d3302",
+    "title": "Academic Professional Track (Non-Tenure): Open Rank & Title",
+    "institution": "Texas A&M University - College Station",
+    "link": "http://engineering.academickeys.com/job/vl1y07qc/Academic-Professional-Track-NonTenure-Open-Rank--Title-College-Station-Campus",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Non-tenure academic professional track position in Construction Science, which falls outside transportation engineering and planning.",
+    "date_filtered": "2026-12-20"
+  },
+  {
+    "id": "9d4aebecbb68f5a3",
+    "title": "DTU Tenure Track Assistant Professor in Computer Science",
+    "institution": "Technical University of Denmark",
+    "link": "https://dk.linkedin.com/jobs/view/dtu-tenure-track-assistant-professor-in-computer-science-dtu-engineering-technology-at-dtu-technical-university-of-denmark-4500258503",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Position is dedicated to Computer Science and Software Engineering, which is outside the candidate's core transportation engineering field.",
+    "date_filtered": "2026-12-20"
+  },
+  {
+    "id": "9b6fb928277c1942",
+    "title": "Airbus Synthetic Flight Instructor (SFI)",
+    "institution": "Airbus",
+    "link": "https://kr.linkedin.com/jobs/view/airbus-synthetic-flight-instructor-sfi-at-airbus-4192389555",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Flight instructor and pilot training position rather than an academic faculty role.",
+    "date_filtered": "2026-12-20"
+  },
+  {
+    "id": "3ec4840688af2db3",
+    "title": "Flight Simulator Instructor A320 / B737-EN",
+    "institution": "CAE",
+    "link": "https://kr.linkedin.com/jobs/view/flight-simulator-instructor-a320-b737-en-at-cae-4411538607",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Flight simulator instructor position rather than an academic faculty appointment.",
+    "date_filtered": "2026-12-20"
+  },
+  {
+    "id": "92fee28712ba107d",
+    "title": "Term Assistant Teaching Professor in Digital Forestry",
+    "institution": "University of New Brunswick",
+    "link": "https://ca.linkedin.com/jobs/view/faculty-of-forestry-and-environmental-management-term-assistant-teaching-professor-at-university-of-new-brunswick-4504383760",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Teaching faculty position in Digital Forestry, which is outside the candidate's field of transportation engineering and planning.",
+    "date_filtered": "2026-12-20"
   }
 ]
