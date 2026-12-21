@@ -3780,26 +3780,6 @@
     "date_filtered": "2026-12-20"
   },
   {
-    "id": "9b6fb928277c1942",
-    "title": "Airbus Synthetic Flight Instructor (SFI)",
-    "institution": "Airbus",
-    "link": "https://kr.linkedin.com/jobs/view/airbus-synthetic-flight-instructor-sfi-at-airbus-4192389555",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: Flight instructor and pilot training position rather than an academic faculty role.",
-    "date_filtered": "2026-12-20"
-  },
-  {
-    "id": "3ec4840688af2db3",
-    "title": "Flight Simulator Instructor A320 / B737-EN",
-    "institution": "CAE",
-    "link": "https://kr.linkedin.com/jobs/view/flight-simulator-instructor-a320-b737-en-at-cae-4411538607",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: Flight simulator instructor position rather than an academic faculty appointment.",
-    "date_filtered": "2026-12-20"
-  },
-  {
     "id": "92fee28712ba107d",
     "title": "Term Assistant Teaching Professor in Digital Forestry",
     "institution": "University of New Brunswick",
@@ -3808,5 +3788,65 @@
     "fit_score": 1,
     "fit_reason": "Screened out: Teaching faculty position in Digital Forestry, which is outside the candidate's field of transportation engineering and planning.",
     "date_filtered": "2026-12-20"
+  },
+  {
+    "id": "6ca9df54b67ceea3",
+    "title": "Open-Rank Tenured/Tenure-Track Professor in Robotics and Autonomous Systems",
+    "institution": "Vanderbilt University",
+    "link": "http://engineering.academickeys.com/job/867uhx12/OpenRank-TTT-Professor-Dept-of-Mechanical-Engineering---Robotics-and-Autonomous-Systems",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "This Mechanical Engineering search focuses on physical robotics, autonomous hardware, and national security/defense applications rather than transportation systems or travel behavior.",
+    "date_filtered": "2026-12-21"
+  },
+  {
+    "id": "4826ddac769464a3",
+    "title": "Open-Rank Tenured/Tenure-Track Faculty in Water Resources Engineering",
+    "institution": "University of South Carolina",
+    "link": "http://engineering.academickeys.com/job/dtwv68ps/Civil-and-Environmental-Eng-Tenure-Track-Faculty--Open-Rank-Water-Resources-Eng",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Although housed in Civil and Environmental Engineering, this search strictly targets Water Resources Engineering, which is an irrelevant subfield outside the candidate's transportation expertise.",
+    "date_filtered": "2026-12-21"
+  },
+  {
+    "id": "9b6fb928277c1942",
+    "title": "Airbus Synthetic Flight Instructor (SFI)",
+    "institution": "Airbus",
+    "link": "https://kr.linkedin.com/jobs/view/airbus-synthetic-flight-instructor-sfi-at-airbus-4192389555",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: This is an industry flight simulator instructor role at Airbus Korea rather than a university academic faculty position.",
+    "date_filtered": "2026-12-21"
+  },
+  {
+    "id": "3ec4840688af2db3",
+    "title": "Flight Simulator Instructor A320 / B737-EN",
+    "institution": "CAE",
+    "link": "https://kr.linkedin.com/jobs/view/flight-simulator-instructor-a320-b737-en-at-cae-4411538607",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: This is a commercial aviation simulator instructor position at CAE rather than a university faculty appointment.",
+    "date_filtered": "2026-12-21"
+  },
+  {
+    "id": "63648bee2105f2be",
+    "title": "Clinical Assistant/Associate Professor in Construction Engineering and Management",
+    "institution": "University of Illinois Chicago",
+    "link": "https://www.linkedin.com/jobs/view/non-tenure-track-clinical-assistant-associate-professor-construction-engineering-and-management-at-university-of-illinois-chicago-4504522525",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "This non-tenure-track clinical faculty position specifically targets Construction Engineering and Management, which is a non-matching Civil Engineering subfield outside the candidate's transportation specialization.",
+    "date_filtered": "2026-12-21"
+  },
+  {
+    "id": "69ff68a4fb4ebd95",
+    "title": "Assistant or Associate Professor in Robot Dexterity",
+    "institution": "Northwestern University",
+    "link": "https://www.linkedin.com/jobs/view/tenure-track-assistant-or-associate-professor-in-robot-dexterity-at-northwestern-university-4472231575",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "This Mechanical Engineering search focuses on robotic dexterity, tactile sensing, and physical manipulation, which is unrelated to the candidate's transportation engineering and urban planning profile.",
+    "date_filtered": "2026-12-21"
   }
 ]
