@@ -1542,5 +1542,25 @@
   "california state polytechnic university, pomona, pomona, ca": [
     34.0556686,
     -117.8239282
+  ],
+  "hofstra university, hempstead, ny": [
+    40.7169083,
+    -73.6000225
+  ],
+  "elizabeth city state university, elizabeth city, nc": [
+    36.2800894,
+    -76.2133643
+  ],
+  "university of toronto, st. george campus, toronto, ontario": [
+    43.6629,
+    -79.3957
+  ],
+  "delft university of technology, delft, netherlands": [
+    52.0023,
+    4.3736
+  ],
+  "university of south carolina, columbia, columbia, sc": [
+    33.9929,
+    -81.0269
   ]
 }

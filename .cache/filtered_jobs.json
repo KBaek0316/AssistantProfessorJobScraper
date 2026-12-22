@@ -3810,26 +3810,6 @@
     "date_filtered": "2026-12-21"
   },
   {
-    "id": "9b6fb928277c1942",
-    "title": "Airbus Synthetic Flight Instructor (SFI)",
-    "institution": "Airbus",
-    "link": "https://kr.linkedin.com/jobs/view/airbus-synthetic-flight-instructor-sfi-at-airbus-4192389555",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: This is an industry flight simulator instructor role at Airbus Korea rather than a university academic faculty position.",
-    "date_filtered": "2026-12-21"
-  },
-  {
-    "id": "3ec4840688af2db3",
-    "title": "Flight Simulator Instructor A320 / B737-EN",
-    "institution": "CAE",
-    "link": "https://kr.linkedin.com/jobs/view/flight-simulator-instructor-a320-b737-en-at-cae-4411538607",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: This is a commercial aviation simulator instructor position at CAE rather than a university faculty appointment.",
-    "date_filtered": "2026-12-21"
-  },
-  {
     "id": "63648bee2105f2be",
     "title": "Clinical Assistant/Associate Professor in Construction Engineering and Management",
     "institution": "University of Illinois Chicago",
@@ -3848,5 +3828,85 @@
     "fit_score": 2,
     "fit_reason": "This Mechanical Engineering search focuses on robotic dexterity, tactile sensing, and physical manipulation, which is unrelated to the candidate's transportation engineering and urban planning profile.",
     "date_filtered": "2026-12-21"
+  },
+  {
+    "id": "532add6d4209280c",
+    "title": "Assistant or Associate Professor New Mexico Institute of Mining and Technology Materials and Metallurgical Engineering Posted Nov. 4, 2026",
+    "institution": "Academic Institution",
+    "link": "http://engineering.academickeys.com/job/mvy4gt2r/Assistant-or-Associate-Professor",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: The department and research focus (Materials and Metallurgical Engineering) are completely outside the candidate's field of Transportation Engineering.",
+    "date_filtered": "2026-12-22"
+  },
+  {
+    "id": "229a7d0781ab3872",
+    "title": "Visiting Open Rank Clinical Professor - School of Nursing-8",
+    "institution": "Northeastern University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179648564&Title=Visiting%20Open%20Rank%20Clinical%20Professor%20%2D%20School%20of%20Nursing%2D8",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: The position is in the School of Nursing, which is completely irrelevant to the candidate's research profile.",
+    "date_filtered": "2026-12-22"
+  },
+  {
+    "id": "ce6553c406f75b44",
+    "title": "Assistant Professor, Mineral Processing and Extractive Metallurgical Engineering",
+    "institution": "Colorado School of Mines",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179648178&Title=Assistant%20Professor%2C%20Mineral%20Processing%20and%20Extractive%20Metallurgical%20Engineering",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: The position is focused on Mineral Processing and Extractive Metallurgical Engineering, which is an irrelevant subfield for the candidate.",
+    "date_filtered": "2026-12-22"
+  },
+  {
+    "id": "9a79a161eb21e279",
+    "title": "Assistant Professor/Fieldwork Coordinator, Occupational Therapy",
+    "institution": "Lewis University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179648130&Title=Assistant%20Professor%2FFieldwork%20Coordinator%2C%20Occupational%20Therapy",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Position is in Occupational Therapy, which is entirely outside the candidate's academic discipline.",
+    "date_filtered": "2026-12-22"
+  },
+  {
+    "id": "1ecef5ce13b89f46",
+    "title": "Assistant/Associate/Full Teaching Professor in the School of Criminology and Criminal Justice",
+    "institution": "Northeastern University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179647670&Title=Assistant%2FAssociate%2FFull%20Teaching%20Professor%20in%20the%20School%20of%20Criminology%20and%20Criminal%20Justice",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Position is in Criminology and Criminal Justice, which is outside the candidate's area of transportation and urban planning.",
+    "date_filtered": "2026-12-22"
+  },
+  {
+    "id": "b6507ef2347749ec",
+    "title": "Assistant Teaching Professor, Behavioral Neuroscience/Biological Psychology",
+    "institution": "Northeastern University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179647604&Title=Assistant%20Teaching%20Professor%2C%20Behavioral%20Neuroscience%2FBiological%20Psychology",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Position is in Behavioral Neuroscience/Biological Psychology, which is irrelevant to the candidate's technical engineering profile.",
+    "date_filtered": "2026-12-22"
+  },
+  {
+    "id": "9b6fb928277c1942",
+    "title": "Airbus Synthetic Flight Instructor (SFI)",
+    "institution": "Airbus",
+    "link": "https://kr.linkedin.com/jobs/view/airbus-synthetic-flight-instructor-sfi-at-airbus-4192389555",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "This is a non-academic industry training role for flight simulators, not a university tenure-track faculty position.",
+    "date_filtered": "2026-12-22"
+  },
+  {
+    "id": "3ec4840688af2db3",
+    "title": "Flight Simulator Instructor A320 / B737-EN",
+    "institution": "CAE",
+    "link": "https://kr.linkedin.com/jobs/view/flight-simulator-instructor-a320-b737-en-at-cae-4411538607",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "This is an industry training and certification role, not an academic faculty position.",
+    "date_filtered": "2026-12-22"
   }
 ]
