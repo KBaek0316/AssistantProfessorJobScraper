@@ -3830,14 +3830,34 @@
     "date_filtered": "2026-12-21"
   },
   {
-    "id": "532add6d4209280c",
-    "title": "Assistant or Associate Professor New Mexico Institute of Mining and Technology Materials and Metallurgical Engineering Posted Nov. 4, 2026",
-    "institution": "Academic Institution",
-    "link": "http://engineering.academickeys.com/job/mvy4gt2r/Assistant-or-Associate-Professor",
-    "status": "Filtered (Non-Faculty / Seniority)",
+    "id": "1866331b9bd187f6",
+    "title": "Assistant or Associate Professor",
+    "institution": "New Mexico Institute of Mining and Technology",
+    "link": "http://engineering.academickeys.com/job/z86ts3vc/Open-Rank-Faculty--Artificial-Intelligence",
+    "status": "Filtered (Low Relevance)",
     "fit_score": 1,
-    "fit_reason": "Screened out: The department and research focus (Materials and Metallurgical Engineering) are completely outside the candidate's field of Transportation Engineering.",
-    "date_filtered": "2026-12-22"
+    "fit_reason": "Screened out: The position is in Materials and Metallurgical Engineering, which is outside the candidate's research expertise.",
+    "date_filtered": "2026-12-23"
+  },
+  {
+    "id": "a65c360229e26a4a",
+    "title": "Assistant Professor of Social Work",
+    "institution": "Hope College",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179649128&Title=Sociology%20%26%20Social%20Work%2DAssistant%20Professor%20of%20Social%20Work",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Position is in Social Work, which is unrelated to Transportation Engineering.",
+    "date_filtered": "2026-12-23"
+  },
+  {
+    "id": "7bded0837e4f06d6",
+    "title": "Faculty of Operation & Supply Chain Management",
+    "institution": "Vin University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179648774&Title=%5BAY26%2D27%5D%20Faculty%20of%20Operation%20%26%20Supply%20Chain%20Management",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Screened out: Position is in Operation & Supply Chain Management within a College of Business and Management, outside candidate's focus.",
+    "date_filtered": "2026-12-23"
   },
   {
     "id": "229a7d0781ab3872",
@@ -3846,18 +3866,18 @@
     "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179648564&Title=Visiting%20Open%20Rank%20Clinical%20Professor%20%2D%20School%20of%20Nursing%2D8",
     "status": "Filtered (Non-Faculty / Seniority)",
     "fit_score": 1,
-    "fit_reason": "Screened out: The position is in the School of Nursing, which is completely irrelevant to the candidate's research profile.",
-    "date_filtered": "2026-12-22"
+    "fit_reason": "Screened out: Position is in Nursing, which is not an academic target field.",
+    "date_filtered": "2026-12-23"
   },
   {
-    "id": "ce6553c406f75b44",
-    "title": "Assistant Professor, Mineral Processing and Extractive Metallurgical Engineering",
+    "id": "61523fa78c2c3b8d",
+    "title": "Teaching Faculty",
     "institution": "Colorado School of Mines",
-    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179648178&Title=Assistant%20Professor%2C%20Mineral%20Processing%20and%20Extractive%20Metallurgical%20Engineering",
-    "status": "Filtered (Non-Faculty / Seniority)",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179648180&Title=Teaching%20Faculty%20in%20the%20George%20S%2E%20Ansell%20Department%20of%20Metallurgical%20and%20Materials%20Engineering",
+    "status": "Filtered (Low Relevance)",
     "fit_score": 1,
-    "fit_reason": "Screened out: The position is focused on Mineral Processing and Extractive Metallurgical Engineering, which is an irrelevant subfield for the candidate.",
-    "date_filtered": "2026-12-22"
+    "fit_reason": "Screened out: Position is in Metallurgical and Materials Engineering, which is not relevant to the candidate's transportation expertise.",
+    "date_filtered": "2026-12-23"
   },
   {
     "id": "9a79a161eb21e279",
@@ -3866,8 +3886,8 @@
     "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179648130&Title=Assistant%20Professor%2FFieldwork%20Coordinator%2C%20Occupational%20Therapy",
     "status": "Filtered (Non-Faculty / Seniority)",
     "fit_score": 1,
-    "fit_reason": "Screened out: Position is in Occupational Therapy, which is entirely outside the candidate's academic discipline.",
-    "date_filtered": "2026-12-22"
+    "fit_reason": "Screened out: Position is in Occupational Therapy, which is outside the candidate's target disciplines.",
+    "date_filtered": "2026-12-23"
   },
   {
     "id": "1ecef5ce13b89f46",
@@ -3876,18 +3896,48 @@
     "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179647670&Title=Assistant%2FAssociate%2FFull%20Teaching%20Professor%20in%20the%20School%20of%20Criminology%20and%20Criminal%20Justice",
     "status": "Filtered (Non-Faculty / Seniority)",
     "fit_score": 1,
-    "fit_reason": "Screened out: Position is in Criminology and Criminal Justice, which is outside the candidate's area of transportation and urban planning.",
-    "date_filtered": "2026-12-22"
+    "fit_reason": "Screened out: Position is in Criminology and Criminal Justice, which is outside the candidate's research field.",
+    "date_filtered": "2026-12-23"
   },
   {
     "id": "b6507ef2347749ec",
     "title": "Assistant Teaching Professor, Behavioral Neuroscience/Biological Psychology",
     "institution": "Northeastern University",
     "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179647604&Title=Assistant%20Teaching%20Professor%2C%20Behavioral%20Neuroscience%2FBiological%20Psychology",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "The position focuses on Behavioral Neuroscience and Biological Psychology, which is completely unrelated to the candidate's specialization in Transportation Engineering, Civil Engineering, and Urban Planning.",
+    "date_filtered": "2026-12-23"
+  },
+  {
+    "id": "5e0bb7b0148c6ed8",
+    "title": "Part - Time Instructor, DOT Transportation - DWED - FY 2027",
+    "institution": "College of Southern Nevada",
+    "link": "https://jobs.chronicle.com/job/38063177/part-time-instructor-dot-transportation-dwed-fy-2027/",
     "status": "Filtered (Non-Faculty / Seniority)",
     "fit_score": 1,
-    "fit_reason": "Screened out: Position is in Behavioral Neuroscience/Biological Psychology, which is irrelevant to the candidate's technical engineering profile.",
-    "date_filtered": "2026-12-22"
+    "fit_reason": "Screened out: Contingent part-time adjunct vocational instructor role focused on commercial vehicle inspection and DOT/OSHA compliance training rather than a tenure-track or university faculty appointment.",
+    "date_filtered": "2026-12-23"
+  },
+  {
+    "id": "9080ef9ad2d04492",
+    "title": "[AY26-27] Faculty of Operation & Supply Chain Management",
+    "institution": "VinUniversity",
+    "link": "https://jobs.chronicle.com/job/38081956/-ay26-27-faculty-of-operation-and-supply-chain-management/",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Location outside target geographic scope (Hanoi City, Vietnam).",
+    "date_filtered": "2026-12-23"
+  },
+  {
+    "id": "befb84dc13ff58bf",
+    "title": "Assistant Professor in Experimental Fluid Dynamics",
+    "institution": "Eindhoven University of Technology (TU/e)",
+    "link": "https://nl.linkedin.com/jobs/view/assistant-professor-in-experimental-fluid-dynamics-at-tu-e-chemical-engineering-and-chemistry-4503419301",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: The position focuses on experimental fluid dynamics and transport phenomena in chemical engineering, which falls outside the candidate's core transportation engineering and planning profile.",
+    "date_filtered": "2026-12-23"
   },
   {
     "id": "9b6fb928277c1942",
@@ -3896,8 +3946,8 @@
     "link": "https://kr.linkedin.com/jobs/view/airbus-synthetic-flight-instructor-sfi-at-airbus-4192389555",
     "status": "Filtered (Non-Faculty / Seniority)",
     "fit_score": 1,
-    "fit_reason": "This is a non-academic industry training role for flight simulators, not a university tenure-track faculty position.",
-    "date_filtered": "2026-12-22"
+    "fit_reason": "Screened out: This is an industry pilot training position (Synthetic Flight Instructor) rather than an academic faculty role.",
+    "date_filtered": "2026-12-23"
   },
   {
     "id": "3ec4840688af2db3",
@@ -3906,7 +3956,27 @@
     "link": "https://kr.linkedin.com/jobs/view/flight-simulator-instructor-a320-b737-en-at-cae-4411538607",
     "status": "Filtered (Non-Faculty / Seniority)",
     "fit_score": 1,
-    "fit_reason": "This is an industry training and certification role, not an academic faculty position.",
-    "date_filtered": "2026-12-22"
+    "fit_reason": "Screened out: This is a commercial flight simulator instructor position in aviation training, not an academic faculty appointment.",
+    "date_filtered": "2026-12-23"
+  },
+  {
+    "id": "caafff60ed705f04",
+    "title": "Assistant or Associate Professor - Construction Management",
+    "institution": "Boise State University",
+    "link": "https://www.linkedin.com/jobs/view/assistant-or-associate-professor-construction-management-at-boise-state-university-4503575830",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Screened out due to non-matching subfield in Construction Management rather than Transportation Engineering.",
+    "date_filtered": "2026-12-23"
+  },
+  {
+    "id": "5a48f660e30a26a4",
+    "title": "Assistant Professor of Mechanical Engineering",
+    "institution": "Dalhousie University",
+    "link": "https://ca.linkedin.com/jobs/view/assistant-professor-of-mechanical-engineering-at-dalhousie-university-4505435535",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Screened out due to non-matching subfield in Mechanical Engineering (solid mechanics and finite element modeling) rather than Transportation Engineering.",
+    "date_filtered": "2026-12-23"
   }
 ]
