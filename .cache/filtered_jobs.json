@@ -3860,16 +3860,6 @@
     "date_filtered": "2026-12-23"
   },
   {
-    "id": "229a7d0781ab3872",
-    "title": "Visiting Open Rank Clinical Professor - School of Nursing-8",
-    "institution": "Northeastern University",
-    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179648564&Title=Visiting%20Open%20Rank%20Clinical%20Professor%20%2D%20School%20of%20Nursing%2D8",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: Position is in Nursing, which is not an academic target field.",
-    "date_filtered": "2026-12-23"
-  },
-  {
     "id": "61523fa78c2c3b8d",
     "title": "Teaching Faculty",
     "institution": "Colorado School of Mines",
@@ -3877,26 +3867,6 @@
     "status": "Filtered (Low Relevance)",
     "fit_score": 1,
     "fit_reason": "Screened out: Position is in Metallurgical and Materials Engineering, which is not relevant to the candidate's transportation expertise.",
-    "date_filtered": "2026-12-23"
-  },
-  {
-    "id": "9a79a161eb21e279",
-    "title": "Assistant Professor/Fieldwork Coordinator, Occupational Therapy",
-    "institution": "Lewis University",
-    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179648130&Title=Assistant%20Professor%2FFieldwork%20Coordinator%2C%20Occupational%20Therapy",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: Position is in Occupational Therapy, which is outside the candidate's target disciplines.",
-    "date_filtered": "2026-12-23"
-  },
-  {
-    "id": "1ecef5ce13b89f46",
-    "title": "Assistant/Associate/Full Teaching Professor in the School of Criminology and Criminal Justice",
-    "institution": "Northeastern University",
-    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179647670&Title=Assistant%2FAssociate%2FFull%20Teaching%20Professor%20in%20the%20School%20of%20Criminology%20and%20Criminal%20Justice",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: Position is in Criminology and Criminal Justice, which is outside the candidate's research field.",
     "date_filtered": "2026-12-23"
   },
   {
@@ -3910,26 +3880,6 @@
     "date_filtered": "2026-12-23"
   },
   {
-    "id": "5e0bb7b0148c6ed8",
-    "title": "Part - Time Instructor, DOT Transportation - DWED - FY 2027",
-    "institution": "College of Southern Nevada",
-    "link": "https://jobs.chronicle.com/job/38063177/part-time-instructor-dot-transportation-dwed-fy-2027/",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: Contingent part-time adjunct vocational instructor role focused on commercial vehicle inspection and DOT/OSHA compliance training rather than a tenure-track or university faculty appointment.",
-    "date_filtered": "2026-12-23"
-  },
-  {
-    "id": "9080ef9ad2d04492",
-    "title": "[AY26-27] Faculty of Operation & Supply Chain Management",
-    "institution": "VinUniversity",
-    "link": "https://jobs.chronicle.com/job/38081956/-ay26-27-faculty-of-operation-and-supply-chain-management/",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: Location outside target geographic scope (Hanoi City, Vietnam).",
-    "date_filtered": "2026-12-23"
-  },
-  {
     "id": "befb84dc13ff58bf",
     "title": "Assistant Professor in Experimental Fluid Dynamics",
     "institution": "Eindhoven University of Technology (TU/e)",
@@ -3937,26 +3887,6 @@
     "status": "Filtered (Low Relevance)",
     "fit_score": 1,
     "fit_reason": "Screened out: The position focuses on experimental fluid dynamics and transport phenomena in chemical engineering, which falls outside the candidate's core transportation engineering and planning profile.",
-    "date_filtered": "2026-12-23"
-  },
-  {
-    "id": "9b6fb928277c1942",
-    "title": "Airbus Synthetic Flight Instructor (SFI)",
-    "institution": "Airbus",
-    "link": "https://kr.linkedin.com/jobs/view/airbus-synthetic-flight-instructor-sfi-at-airbus-4192389555",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: This is an industry pilot training position (Synthetic Flight Instructor) rather than an academic faculty role.",
-    "date_filtered": "2026-12-23"
-  },
-  {
-    "id": "3ec4840688af2db3",
-    "title": "Flight Simulator Instructor A320 / B737-EN",
-    "institution": "CAE",
-    "link": "https://kr.linkedin.com/jobs/view/flight-simulator-instructor-a320-b737-en-at-cae-4411538607",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: This is a commercial flight simulator instructor position in aviation training, not an academic faculty appointment.",
     "date_filtered": "2026-12-23"
   },
   {
@@ -3978,5 +3908,225 @@
     "fit_score": 2,
     "fit_reason": "Screened out due to non-matching subfield in Mechanical Engineering (solid mechanics and finite element modeling) rather than Transportation Engineering.",
     "date_filtered": "2026-12-23"
+  },
+  {
+    "id": "451fe3a9c76bf21b",
+    "title": "Assistant Professor of Mechanical Engineering - Solid Mechanics",
+    "institution": "University of South Carolina",
+    "link": "http://engineering.academickeys.com/job/0q5psrzx/Assistant-Professor-of-Mechanical-Engineering-Solid-Mechanics",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This tenure-track Assistant Professor position is in Mechanical Engineering (Solid Mechanics), which falls completely outside the candidate's expertise in Transportation Engineering and Urban Planning.",
+    "date_filtered": "2026-12-24"
+  },
+  {
+    "id": "80af845abbd67a6e",
+    "title": "Assistant/Associate Professor of Nursing",
+    "institution": "Hawaii Pacific University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179650283&Title=Assistant%2FAssociate%20Professor%20of%20Nursing",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This Nursing faculty position is completely unrelated to the candidate's background in Transportation Engineering and Urban Planning.",
+    "date_filtered": "2026-12-24"
+  },
+  {
+    "id": "e06a622b36deb775",
+    "title": "Clinical Assistant Professor of Welding, Missoula College",
+    "institution": "University of Montana, Missoula College",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179650263&Title=Clinical%20Assistant%20Professor%20of%20Welding%2C%20Missoula%20College",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This non-tenurable clinical instruction role in Welding Technology at a two-year college is completely unrelated to Transportation Engineering or Urban Planning research.",
+    "date_filtered": "2026-12-24"
+  },
+  {
+    "id": "229a7d0781ab3872",
+    "title": "Visiting Open Rank Clinical Professor - School of Nursing-8",
+    "institution": "Northeastern University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179648564&Title=Visiting%20Open%20Rank%20Clinical%20Professor%20%2D%20School%20of%20Nursing%2D8",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "This visiting clinical faculty position in Nursing is both a temporary visiting appointment and completely unrelated to Transportation Engineering and Urban Planning.",
+    "date_filtered": "2026-12-24"
+  },
+  {
+    "id": "ce6553c406f75b44",
+    "title": "Assistant Professor, Mineral Processing and Extractive Metallurgical Engineering",
+    "institution": "Colorado School of Mines",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179648178&Title=Assistant%20Professor%2C%20Mineral%20Processing%20and%20Extractive%20Metallurgical%20Engineering",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This Assistant Professor position in Mineral Processing and Extractive Metallurgical Engineering within Chemical Engineering is completely outside the candidate's Transportation Engineering and Urban Planning expertise.",
+    "date_filtered": "2026-12-24"
+  },
+  {
+    "id": "9a79a161eb21e279",
+    "title": "Assistant Professor/Fieldwork Coordinator, Occupational Therapy",
+    "institution": "Lewis University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179648130&Title=Assistant%20Professor%2FFieldwork%20Coordinator%2C%20Occupational%20Therapy",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This Occupational Therapy faculty and fieldwork coordinator position is completely unrelated to Transportation Engineering and Urban Planning.",
+    "date_filtered": "2026-12-24"
+  },
+  {
+    "id": "1ecef5ce13b89f46",
+    "title": "Assistant/Associate/Full Teaching Professor in the School of Criminology and Criminal Justice",
+    "institution": "Northeastern University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179647670&Title=Assistant%2FAssociate%2FFull%20Teaching%20Professor%20in%20the%20School%20of%20Criminology%20and%20Criminal%20Justice",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This teaching professor position in Criminology and Criminal Justice is completely unrelated to the candidate's Transportation Engineering and Urban Planning profile.",
+    "date_filtered": "2026-12-24"
+  },
+  {
+    "id": "e964193da1933258",
+    "title": "Assistant Professor in the Biomechanics of Human Movement",
+    "institution": "Simon Fraser University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179646746&Title=Assistant%20Professor%20in%20the%20Biomechanics%20of%20Human%20Movement",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "The position focuses on the biomechanics of human movement in kinesiology, which is completely unrelated to transportation engineering or urban planning.",
+    "date_filtered": "2026-12-24"
+  },
+  {
+    "id": "11f6dc22d6242fd2",
+    "title": "Assistant Professor of Music Education",
+    "institution": "California State University, Fresno",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179650224&Title=Music%20Education%20%2D%20Assistant%20Professor",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "The position is in Music Education, which has no alignment with transportation engineering, urban mobility, or urban planning.",
+    "date_filtered": "2026-12-24"
+  },
+  {
+    "id": "ff58a006a5c914dd",
+    "title": "Tenure-Track Assistant Professor of Mathematics",
+    "institution": "Indiana State University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179649254&Title=Tenure%2DTrack%20Assistant%20Professor",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This tenure-track position per the verified snippet is in Mathematics, which is unrelated to the candidate's transportation engineering and urban planning specialties.",
+    "date_filtered": "2026-12-24"
+  },
+  {
+    "id": "d3eb97d79ceb22d7",
+    "title": "Assistant Professor of Practice - Social Work",
+    "institution": "University of Texas at San Antonio",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179649005&Title=Assistant%20Professor%20of%20Practice%20%2D%20College%20for%20Health%2C%20Community%20and%20Policy%20%2D%20Social%20Work",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "The Assistant Professor of Practice role is in Social Work, which is completely outside the candidate's civil and transportation engineering domain.",
+    "date_filtered": "2026-12-24"
+  },
+  {
+    "id": "0da75d7db4e89c70",
+    "title": "African American Studies: Contract Instructor - College Credit",
+    "institution": "San Diego Community College District",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179648262&Title=African%20American%20Studies%3A%20Contract%20Instructor%20%2D%20College%20Credit",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "This is a contingent contract instructor role in African American Studies, which is both outside target faculty appointment types and unrelated to transportation engineering.",
+    "date_filtered": "2026-12-24"
+  },
+  {
+    "id": "15b4e2428b8ba0d4",
+    "title": "Assistant Professor - English",
+    "institution": "LaGuardia Community College",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179647919&Title=Assistant%20Professor%20%2D%20English%20%28Multiple%20Positions%29",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "The position is in English and Literature, which has no relevance to transportation engineering or urban planning.",
+    "date_filtered": "2026-12-24"
+  },
+  {
+    "id": "51f83aefae9fdc7e",
+    "title": "Assistant Professor - Criminal Justice",
+    "institution": "LaGuardia Community College",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179647914&Title=Assistant%20Professor%20%2D%20Criminal%20Justice",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "The position is in Criminal Justice, which is completely unrelated to the candidate's expertise in transportation engineering and urban planning.",
+    "date_filtered": "2026-12-24"
+  },
+  {
+    "id": "5e0bb7b0148c6ed8",
+    "title": "Part - Time Instructor, DOT Transportation - DWED - FY 2027",
+    "institution": "College of Southern Nevada",
+    "link": "https://jobs.chronicle.com/job/38063177/part-time-instructor-dot-transportation-dwed-fy-2027/",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out as a part-time, adjunct vocational workforce training role focused on commercial vehicle safety inspections rather than an eligible academic faculty position.",
+    "date_filtered": "2026-12-24"
+  },
+  {
+    "id": "fcc7cec57c47b6d9",
+    "title": "Visiting Assistant Professor of Psychology",
+    "institution": "Haverford College",
+    "link": "https://jobs.chronicle.com/job/38074251/visiting-assistant-professor-of-psychology/",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Position is a visiting psychology appointment unrelated to transportation engineering, urban planning, or mobility systems.",
+    "date_filtered": "2026-12-24"
+  },
+  {
+    "id": "9080ef9ad2d04492",
+    "title": "[AY26-27] Faculty of Operation & Supply Chain Management",
+    "institution": "VinUniversity",
+    "link": "https://jobs.chronicle.com/job/38081956/-ay26-27-faculty-of-operation-and-supply-chain-management/",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Location outside target geographic scope (Hanoi City, Vietnam).",
+    "date_filtered": "2026-12-24"
+  },
+  {
+    "id": "8aa8a3c1b4370354",
+    "title": "Assistant Professor, Agricultural Trade",
+    "institution": "University of Saskatchewan",
+    "link": "https://ca.linkedin.com/jobs/view/assistant-professor-agricultural-trade-college-of-agriculture-bioresources-at-university-of-saskatchewan-4503857421",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Position focuses on agricultural economics and international commodity trade, which is unrelated to the candidate's transportation engineering and urban planning profile.",
+    "date_filtered": "2026-12-24"
+  },
+  {
+    "id": "9b6fb928277c1942",
+    "title": "Airbus Synthetic Flight Instructor (SFI)",
+    "institution": "Airbus",
+    "link": "https://kr.linkedin.com/jobs/view/airbus-synthetic-flight-instructor-sfi-at-airbus-4192389555",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Non-academic industry flight simulator instructor role rather than a university faculty position.",
+    "date_filtered": "2026-12-24"
+  },
+  {
+    "id": "3ec4840688af2db3",
+    "title": "Flight Simulator Instructor A320 / B737-EN",
+    "institution": "CAE",
+    "link": "https://kr.linkedin.com/jobs/view/flight-simulator-instructor-a320-b737-en-at-cae-4411538607",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Non-academic industry flight simulator instructor role rather than a university faculty position.",
+    "date_filtered": "2026-12-24"
+  },
+  {
+    "id": "4bb103391d2c1321",
+    "title": "Assistant/Associate Professor of Kinesiology - Motor Behavior",
+    "institution": "Miami University",
+    "link": "https://www.linkedin.com/jobs/view/assistant-associate-professor-of-kinesiology-motor-behavior-kinesiology-nutrition-and-health-at-miami-university-4503895146",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Position focuses on kinesiology, motor behavior, motor learning, and biomechanics, which is completely unrelated to transportation engineering and urban planning.",
+    "date_filtered": "2026-12-24"
+  },
+  {
+    "id": "e1916551baad577e",
+    "title": "Part-time Instructor (LiPACE) - (26002U8)",
+    "institution": "Hong Kong Metropolitan University",
+    "link": "https://hk.linkedin.com/jobs/view/part-time-instructor-lipace-26002u8-at-hong-kong-metropolitan-university-4503084511",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out as a part-time continuing education instructor appointment rather than a tenure-track research/teaching faculty position.",
+    "date_filtered": "2026-12-24"
   }
 ]
