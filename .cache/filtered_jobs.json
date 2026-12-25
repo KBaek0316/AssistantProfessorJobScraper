@@ -3940,16 +3940,6 @@
     "date_filtered": "2026-12-24"
   },
   {
-    "id": "229a7d0781ab3872",
-    "title": "Visiting Open Rank Clinical Professor - School of Nursing-8",
-    "institution": "Northeastern University",
-    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179648564&Title=Visiting%20Open%20Rank%20Clinical%20Professor%20%2D%20School%20of%20Nursing%2D8",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "This visiting clinical faculty position in Nursing is both a temporary visiting appointment and completely unrelated to Transportation Engineering and Urban Planning.",
-    "date_filtered": "2026-12-24"
-  },
-  {
     "id": "ce6553c406f75b44",
     "title": "Assistant Professor, Mineral Processing and Extractive Metallurgical Engineering",
     "institution": "Colorado School of Mines",
@@ -4020,16 +4010,6 @@
     "date_filtered": "2026-12-24"
   },
   {
-    "id": "0da75d7db4e89c70",
-    "title": "African American Studies: Contract Instructor - College Credit",
-    "institution": "San Diego Community College District",
-    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179648262&Title=African%20American%20Studies%3A%20Contract%20Instructor%20%2D%20College%20Credit",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "This is a contingent contract instructor role in African American Studies, which is both outside target faculty appointment types and unrelated to transportation engineering.",
-    "date_filtered": "2026-12-24"
-  },
-  {
     "id": "15b4e2428b8ba0d4",
     "title": "Assistant Professor - English",
     "institution": "LaGuardia Community College",
@@ -4050,16 +4030,6 @@
     "date_filtered": "2026-12-24"
   },
   {
-    "id": "5e0bb7b0148c6ed8",
-    "title": "Part - Time Instructor, DOT Transportation - DWED - FY 2027",
-    "institution": "College of Southern Nevada",
-    "link": "https://jobs.chronicle.com/job/38063177/part-time-instructor-dot-transportation-dwed-fy-2027/",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out as a part-time, adjunct vocational workforce training role focused on commercial vehicle safety inspections rather than an eligible academic faculty position.",
-    "date_filtered": "2026-12-24"
-  },
-  {
     "id": "fcc7cec57c47b6d9",
     "title": "Visiting Assistant Professor of Psychology",
     "institution": "Haverford College",
@@ -4067,16 +4037,6 @@
     "status": "Filtered (Low Relevance)",
     "fit_score": 1,
     "fit_reason": "Position is a visiting psychology appointment unrelated to transportation engineering, urban planning, or mobility systems.",
-    "date_filtered": "2026-12-24"
-  },
-  {
-    "id": "9080ef9ad2d04492",
-    "title": "[AY26-27] Faculty of Operation & Supply Chain Management",
-    "institution": "VinUniversity",
-    "link": "https://jobs.chronicle.com/job/38081956/-ay26-27-faculty-of-operation-and-supply-chain-management/",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: Location outside target geographic scope (Hanoi City, Vietnam).",
     "date_filtered": "2026-12-24"
   },
   {
@@ -4090,26 +4050,6 @@
     "date_filtered": "2026-12-24"
   },
   {
-    "id": "9b6fb928277c1942",
-    "title": "Airbus Synthetic Flight Instructor (SFI)",
-    "institution": "Airbus",
-    "link": "https://kr.linkedin.com/jobs/view/airbus-synthetic-flight-instructor-sfi-at-airbus-4192389555",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: Non-academic industry flight simulator instructor role rather than a university faculty position.",
-    "date_filtered": "2026-12-24"
-  },
-  {
-    "id": "3ec4840688af2db3",
-    "title": "Flight Simulator Instructor A320 / B737-EN",
-    "institution": "CAE",
-    "link": "https://kr.linkedin.com/jobs/view/flight-simulator-instructor-a320-b737-en-at-cae-4411538607",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: Non-academic industry flight simulator instructor role rather than a university faculty position.",
-    "date_filtered": "2026-12-24"
-  },
-  {
     "id": "4bb103391d2c1321",
     "title": "Assistant/Associate Professor of Kinesiology - Motor Behavior",
     "institution": "Miami University",
@@ -4120,13 +4060,73 @@
     "date_filtered": "2026-12-24"
   },
   {
-    "id": "e1916551baad577e",
-    "title": "Part-time Instructor (LiPACE) - (26002U8)",
-    "institution": "Hong Kong Metropolitan University",
-    "link": "https://hk.linkedin.com/jobs/view/part-time-instructor-lipace-26002u8-at-hong-kong-metropolitan-university-4503084511",
+    "id": "2ecaad87429b3b2b",
+    "title": "Tenure-Track Faculty Position in Biomedical Engineering",
+    "institution": "Florida A&M University - Florida State University",
+    "link": "http://engineering.academickeys.com/job/sqxpmu3t/TenureTrack-Faculty-Position-in-Biomedical-Engineering",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Biomedical Engineering is completely outside the candidate's core transportation engineering and planning expertise.",
+    "date_filtered": "2026-12-25"
+  },
+  {
+    "id": "49d624c93a75d269",
+    "title": "Clinical Assistant Professor of Diesel",
+    "institution": "University of Montana",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179650261&Title=Clinical%20Assistant%20Professor%20of%20Diesel%2C%20Missoula%20College",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "This non-tenurable clinical position focuses on vocational diesel technology and heavy equipment operation rather than academic transportation engineering research.",
+    "date_filtered": "2026-12-25"
+  },
+  {
+    "id": "229a7d0781ab3872",
+    "title": "Visiting Open Rank Clinical Professor",
+    "institution": "Northeastern University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179648564&Title=Visiting%20Open%20Rank%20Clinical%20Professor%20%2D%20School%20of%20Nursing%2D8",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Nursing faculty position entirely outside the candidate's engineering and planning discipline.",
+    "date_filtered": "2026-12-25"
+  },
+  {
+    "id": "5e0bb7b0148c6ed8",
+    "title": "Part-Time Instructor, DOT Transportation",
+    "institution": "College of Southern Nevada",
+    "link": "https://jobs.chronicle.com/job/38063177/part-time-instructor-dot-transportation-dwed-fy-2027/",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "This part-time vocational instructor role focuses on DOT regulatory compliance and commercial vehicle inspection rather than advanced transportation engineering research.",
+    "date_filtered": "2026-12-25"
+  },
+  {
+    "id": "9b6fb928277c1942",
+    "title": "Airbus Synthetic Flight Instructor (SFI)",
+    "institution": "Airbus",
+    "link": "https://kr.linkedin.com/jobs/view/airbus-synthetic-flight-instructor-sfi-at-airbus-4192389555",
     "status": "Filtered (Non-Faculty / Seniority)",
     "fit_score": 1,
-    "fit_reason": "Screened out as a part-time continuing education instructor appointment rather than a tenure-track research/teaching faculty position.",
-    "date_filtered": "2026-12-24"
+    "fit_reason": "Screened out: Commercial airline flight instructor position rather than an academic faculty appointment.",
+    "date_filtered": "2026-12-25"
+  },
+  {
+    "id": "3ec4840688af2db3",
+    "title": "Flight Simulator Instructor A320 / B737-EN",
+    "institution": "CAE",
+    "link": "https://kr.linkedin.com/jobs/view/flight-simulator-instructor-a320-b737-en-at-cae-4411538607",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Role is a temporary flight simulator instructor position rather than a faculty member appointment.",
+    "date_filtered": "2026-12-25"
+  },
+  {
+    "id": "e3b2e46f85372ed4",
+    "title": "Assistant Professor of Kinesiology - Exercise Science",
+    "institution": "Miami University",
+    "link": "https://www.linkedin.com/jobs/view/assistant-professor-of-kinesiology-exercise-science-kinesiology-nutrition-and-health-at-miami-university-4503877861",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Position is in Kinesiology and Exercise Science, which is entirely outside the candidate's core field of transportation engineering.",
+    "date_filtered": "2026-12-25"
   }
 ]
