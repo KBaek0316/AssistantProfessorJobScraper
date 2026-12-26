@@ -4100,26 +4100,6 @@
     "date_filtered": "2026-12-25"
   },
   {
-    "id": "9b6fb928277c1942",
-    "title": "Airbus Synthetic Flight Instructor (SFI)",
-    "institution": "Airbus",
-    "link": "https://kr.linkedin.com/jobs/view/airbus-synthetic-flight-instructor-sfi-at-airbus-4192389555",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: Commercial airline flight instructor position rather than an academic faculty appointment.",
-    "date_filtered": "2026-12-25"
-  },
-  {
-    "id": "3ec4840688af2db3",
-    "title": "Flight Simulator Instructor A320 / B737-EN",
-    "institution": "CAE",
-    "link": "https://kr.linkedin.com/jobs/view/flight-simulator-instructor-a320-b737-en-at-cae-4411538607",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: Role is a temporary flight simulator instructor position rather than a faculty member appointment.",
-    "date_filtered": "2026-12-25"
-  },
-  {
     "id": "e3b2e46f85372ed4",
     "title": "Assistant Professor of Kinesiology - Exercise Science",
     "institution": "Miami University",
@@ -4128,5 +4108,65 @@
     "fit_score": 1,
     "fit_reason": "Screened out: Position is in Kinesiology and Exercise Science, which is entirely outside the candidate's core field of transportation engineering.",
     "date_filtered": "2026-12-25"
+  },
+  {
+    "id": "532add6d4209280c",
+    "title": "Assistant or Associate Professor",
+    "institution": "New Mexico Institute of Mining and Technology",
+    "link": "http://engineering.academickeys.com/job/mvy4gt2r/Assistant-or-Associate-Professor",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Screened out: Position is in Materials and Metallurgical Engineering, which is outside the candidate's transportation engineering expertise.",
+    "date_filtered": "2026-12-26"
+  },
+  {
+    "id": "ea12ea65e2b9e3b2",
+    "title": "Assistant Professor in Aerospace Engineering - Metallurgy and Materials",
+    "institution": "University of Birmingham",
+    "link": "https://uk.linkedin.com/jobs/view/assistant-professor-in-aerospace-engineering-metallurgy-and-materials-engineering-and-physical-sciences-grade-8-108409-at-university-of-birmingham-4500959024",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Screened out: Position is in Aerospace Engineering and Metallurgy, which is entirely outside the candidate's transportation engineering expertise.",
+    "date_filtered": "2026-12-26"
+  },
+  {
+    "id": "9b6fb928277c1942",
+    "title": "Airbus Synthetic Flight Instructor (SFI)",
+    "institution": "Airbus",
+    "link": "https://kr.linkedin.com/jobs/view/airbus-synthetic-flight-instructor-sfi-at-airbus-4192389555",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Non-faculty flight instructor role.",
+    "date_filtered": "2026-12-26"
+  },
+  {
+    "id": "3ec4840688af2db3",
+    "title": "Flight Simulator Instructor A320 / B737-EN",
+    "institution": "CAE",
+    "link": "https://kr.linkedin.com/jobs/view/flight-simulator-instructor-a320-b737-en-at-cae-4411538607",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Non-faculty flight simulator instructor role.",
+    "date_filtered": "2026-12-26"
+  },
+  {
+    "id": "d90fe6a39d4edc30",
+    "title": "2627-128 (b) - Faculty, Marine Engineering - Strait Area Campus",
+    "institution": "Nova Scotia Community College - NSCC",
+    "link": "https://ca.linkedin.com/jobs/view/2627-128-b-faculty-marine-engineering-strait-area-campus-at-nova-scotia-community-college-nscc-4498826480",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Marine Engineering teaching position focused on ships and maritime operations, completely outside transportation engineering and systems.",
+    "date_filtered": "2026-12-26"
+  },
+  {
+    "id": "e99b6a93260ec510",
+    "title": "Tenure-Track Assistant Professor in the Biomechanics of Human Movement",
+    "institution": "Simon Fraser University",
+    "link": "https://ca.linkedin.com/jobs/view/tenure-track-assistant-professor-simon-fraser-at-canadian-society-for-biomechanics-soci%C3%A9t%C3%A9-canadienne-de-biom%C3%A9canique-4503399708",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Screened out: Biomechanics and Kinesiology position focusing on human movement, which falls outside transportation engineering and urban systems.",
+    "date_filtered": "2026-12-26"
   }
 ]
