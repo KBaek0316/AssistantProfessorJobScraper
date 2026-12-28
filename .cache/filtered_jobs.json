@@ -4150,26 +4150,6 @@
     "date_filtered": "2026-12-27"
   },
   {
-    "id": "9b6fb928277c1942",
-    "title": "Airbus Synthetic Flight Instructor (SFI)",
-    "institution": "Airbus",
-    "link": "https://kr.linkedin.com/jobs/view/airbus-synthetic-flight-instructor-sfi-at-airbus-4192389555",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: Non-faculty corporate flight instructor position at an aviation company.",
-    "date_filtered": "2026-12-27"
-  },
-  {
-    "id": "3ec4840688af2db3",
-    "title": "Flight Simulator Instructor A320 / B737-EN",
-    "institution": "CAE",
-    "link": "https://kr.linkedin.com/jobs/view/flight-simulator-instructor-a320-b737-en-at-cae-4411538607",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "This is a flight simulator instructor role for commercial pilot training and does not constitute an academic faculty or research position.",
-    "date_filtered": "2026-12-27"
-  },
-  {
     "id": "673b13de5b362db3",
     "title": "Visiting Assistant Professor of Aerospace Engineering",
     "institution": "Embry-Riddle Aeronautical University",
@@ -4177,16 +4157,6 @@
     "status": "Filtered (Low Relevance)",
     "fit_score": 1,
     "fit_reason": "This is a visiting position in Aerospace Engineering, which is outside the candidate's core field of Civil and Transportation Engineering.",
-    "date_filtered": "2026-12-27"
-  },
-  {
-    "id": "d90fe6a39d4edc30",
-    "title": "2627-128 (b) - Faculty, Marine Engineering - Strait Area Campus",
-    "institution": "Nova Scotia Community College - NSCC",
-    "link": "https://ca.linkedin.com/jobs/view/2627-128-b-faculty-marine-engineering-strait-area-campus-at-nova-scotia-community-college-nscc-4498826480",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: This is a marine engineering instructor position requiring specific maritime certifications (STCW), which is outside the candidate's field of Transportation Engineering and academic research profile.",
     "date_filtered": "2026-12-27"
   },
   {
@@ -4198,5 +4168,45 @@
     "fit_score": 2,
     "fit_reason": "The position is specifically for a researcher in Analysis within a Mathematics/Statistics department, which lacks a connection to the candidate's core expertise in Transportation Engineering.",
     "date_filtered": "2026-12-27"
+  },
+  {
+    "id": "ce71801d08db9827",
+    "title": "Assistant/Associate Professor, Sustainable Industrial Production",
+    "institution": "Aalto University",
+    "link": "https://fi.linkedin.com/jobs/view/assistant-associate-professor-sustainable-industrial-production-at-aalto-university-4498424217",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "This position focuses on sustainable industrial production and manufacturing processes, which is irrelevant to the candidate's transportation engineering background.",
+    "date_filtered": "2026-12-28"
+  },
+  {
+    "id": "9b6fb928277c1942",
+    "title": "Airbus Synthetic Flight Instructor (SFI)",
+    "institution": "Airbus",
+    "link": "https://kr.linkedin.com/jobs/view/airbus-synthetic-flight-instructor-sfi-at-airbus-4192389555",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: This is a flight simulator instructor position rather than a university faculty appointment.",
+    "date_filtered": "2026-12-28"
+  },
+  {
+    "id": "3ec4840688af2db3",
+    "title": "Flight Simulator Instructor A320 / B737-EN",
+    "institution": "CAE",
+    "link": "https://kr.linkedin.com/jobs/view/flight-simulator-instructor-a320-b737-en-at-cae-4411538607",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: This is a flight simulator training role rather than an academic faculty appointment.",
+    "date_filtered": "2026-12-28"
+  },
+  {
+    "id": "d90fe6a39d4edc30",
+    "title": "Faculty, Marine Engineering",
+    "institution": "Nova Scotia Community College - NSCC",
+    "link": "https://ca.linkedin.com/jobs/view/2627-128-b-faculty-marine-engineering-strait-area-campus-at-nova-scotia-community-college-nscc-4498826480",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Screened out: This is a community college faculty position in marine engineering technology, which is completely outside the candidate's transportation engineering focus.",
+    "date_filtered": "2026-12-28"
   }
 ]
