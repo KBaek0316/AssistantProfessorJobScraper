@@ -4200,26 +4200,6 @@
     "date_filtered": "2026-12-29"
   },
   {
-    "id": "9b6fb928277c1942",
-    "title": "Airbus Synthetic Flight Instructor (SFI)",
-    "institution": "Airbus",
-    "link": "https://kr.linkedin.com/jobs/view/airbus-synthetic-flight-instructor-sfi-at-airbus-4192389555",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: Role is a commercial flight instructor position rather than an academic faculty appointment.",
-    "date_filtered": "2026-12-29"
-  },
-  {
-    "id": "3ec4840688af2db3",
-    "title": "Flight Simulator Instructor A320 / B737-EN",
-    "institution": "CAE",
-    "link": "https://kr.linkedin.com/jobs/view/flight-simulator-instructor-a320-b737-en-at-cae-4411538607",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: Role is a temporary commercial flight simulator instructor position rather than an academic faculty appointment.",
-    "date_filtered": "2026-12-29"
-  },
-  {
     "id": "46f21c929b49c7c0",
     "title": "Faculty Associate, Amrita Online MBA Program",
     "institution": "Amrita Vishwa Vidyapeetham",
@@ -4230,13 +4210,43 @@
     "date_filtered": "2026-12-29"
   },
   {
-    "id": "40837b339e494798",
-    "title": "Assistant Professor in Veterinary Physiology",
-    "institution": "University of Nottingham",
-    "link": "https://uk.linkedin.com/jobs/view/assistant-professor-in-veterinary-physiology-at-university-of-nottingham-4505847470",
+    "id": "3e2f5d754ac24efc",
+    "title": "Assistant Professor of Real Estate and Finance",
+    "institution": "University of Connecticut",
+    "link": "https://jobs.chronicle.com/job/38083650/assistant-professor-of-real-estate-and-finance/",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "Screened out: Real estate and finance focus in a business school lacks any connection to transportation engineering, transit operations, or travel demand modeling.",
+    "date_filtered": "2026-12-30"
+  },
+  {
+    "id": "9b6fb928277c1942",
+    "title": "Airbus Synthetic Flight Instructor (SFI)",
+    "institution": "Airbus",
+    "link": "https://kr.linkedin.com/jobs/view/airbus-synthetic-flight-instructor-sfi-at-airbus-4192389555",
     "status": "Filtered (Non-Faculty / Seniority)",
     "fit_score": 1,
-    "fit_reason": "Screened out: Position is in veterinary physiology and veterinary medicine, which is entirely irrelevant to the candidate's transportation engineering profile.",
-    "date_filtered": "2026-12-29"
+    "fit_reason": "Screened out: Flight instructor role is a professional training support position rather than an academic faculty appointment.",
+    "date_filtered": "2026-12-30"
+  },
+  {
+    "id": "3ec4840688af2db3",
+    "title": "Flight Simulator Instructor A320 / B737-EN",
+    "institution": "CAE",
+    "link": "https://kr.linkedin.com/jobs/view/flight-simulator-instructor-a320-b737-en-at-cae-4411538607",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Flight simulator instructor position is a professional training role rather than an academic faculty appointment.",
+    "date_filtered": "2026-12-30"
+  },
+  {
+    "id": "eace5ba345718d3c",
+    "title": "Associate Professor/Assistant Professor in Chinese Language & Literature/History",
+    "institution": "Hong Kong Baptist University",
+    "link": "https://hk.linkedin.com/jobs/view/associate-professor-assistant-professor-in-chinese-language-literature-history-at-hong-kong-baptist-university-4505348027",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out due to completely irrelevant humanities focus in Chinese Language and Literature/History.",
+    "date_filtered": "2026-12-30"
   }
 ]
