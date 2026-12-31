@@ -4220,26 +4220,6 @@
     "date_filtered": "2026-12-30"
   },
   {
-    "id": "9b6fb928277c1942",
-    "title": "Airbus Synthetic Flight Instructor (SFI)",
-    "institution": "Airbus",
-    "link": "https://kr.linkedin.com/jobs/view/airbus-synthetic-flight-instructor-sfi-at-airbus-4192389555",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: Flight instructor role is a professional training support position rather than an academic faculty appointment.",
-    "date_filtered": "2026-12-30"
-  },
-  {
-    "id": "3ec4840688af2db3",
-    "title": "Flight Simulator Instructor A320 / B737-EN",
-    "institution": "CAE",
-    "link": "https://kr.linkedin.com/jobs/view/flight-simulator-instructor-a320-b737-en-at-cae-4411538607",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: Flight simulator instructor position is a professional training role rather than an academic faculty appointment.",
-    "date_filtered": "2026-12-30"
-  },
-  {
     "id": "eace5ba345718d3c",
     "title": "Associate Professor/Assistant Professor in Chinese Language & Literature/History",
     "institution": "Hong Kong Baptist University",
@@ -4248,5 +4228,45 @@
     "fit_score": 1,
     "fit_reason": "Screened out due to completely irrelevant humanities focus in Chinese Language and Literature/History.",
     "date_filtered": "2026-12-30"
+  },
+  {
+    "id": "0696af7565460398",
+    "title": "Faculty in Biology-Human Biology",
+    "institution": "Fresno Pacific University",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179651275&Title=Faculty%20in%20Biology%2DHuman%20Biology",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "This faculty position is dedicated to human biology, anatomy, and physiology, which is completely outside the candidate's engineering and transportation profile.",
+    "date_filtered": "2026-12-31"
+  },
+  {
+    "id": "0da75d7db4e89c70",
+    "title": "African American Studies: Contract Instructor - College Credit",
+    "institution": "San Diego Community College District",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179648262&Title=African%20American%20Studies%3A%20Contract%20Instructor%20%2D%20College%20Credit",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: This is a contract instructor role in ethnic studies rather than a tenure-track or career-track university faculty position in transportation engineering.",
+    "date_filtered": "2026-12-31"
+  },
+  {
+    "id": "9b6fb928277c1942",
+    "title": "Airbus Synthetic Flight Instructor (SFI)",
+    "institution": "Airbus",
+    "link": "https://kr.linkedin.com/jobs/view/airbus-synthetic-flight-instructor-sfi-at-airbus-4192389555",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: This is a commercial flight instructor position rather than an academic faculty appointment.",
+    "date_filtered": "2026-12-31"
+  },
+  {
+    "id": "3ec4840688af2db3",
+    "title": "Flight Simulator Instructor A320 / B737-EN",
+    "institution": "CAE",
+    "link": "https://kr.linkedin.com/jobs/view/flight-simulator-instructor-a320-b737-en-at-cae-4411538607",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Role is a non-faculty flight simulator instructor position located outside the target geographic scope (South Korea).",
+    "date_filtered": "2026-12-31"
   }
 ]
