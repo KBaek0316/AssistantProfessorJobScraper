@@ -4240,33 +4240,53 @@
     "date_filtered": "2026-12-31"
   },
   {
-    "id": "0da75d7db4e89c70",
-    "title": "African American Studies: Contract Instructor - College Credit",
-    "institution": "San Diego Community College District",
-    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179648262&Title=African%20American%20Studies%3A%20Contract%20Instructor%20%2D%20College%20Credit",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: This is a contract instructor role in ethnic studies rather than a tenure-track or career-track university faculty position in transportation engineering.",
-    "date_filtered": "2026-12-31"
+    "id": "3aace19cc2fce11e",
+    "title": "Assistant Professor - Engineering Technology and Industrial Distribution",
+    "institution": "Texas A&M University",
+    "link": "https://www.linkedin.com/jobs/view/tenure-track-assistant-professor-engineering-technology-and-industrial-distribution-multidisciplinary-engineering-technology-mxet-program-at-texas-a-m-university-4448620569",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "The position is situated in Engineering Technology and Industrial Distribution without an emphasis on transportation systems engineering or mobility analytics.",
+    "date_filtered": "2027-01-01"
   },
   {
-    "id": "9b6fb928277c1942",
-    "title": "Airbus Synthetic Flight Instructor (SFI)",
-    "institution": "Airbus",
-    "link": "https://kr.linkedin.com/jobs/view/airbus-synthetic-flight-instructor-sfi-at-airbus-4192389555",
-    "status": "Filtered (Non-Faculty / Seniority)",
-    "fit_score": 1,
-    "fit_reason": "Screened out: This is a commercial flight instructor position rather than an academic faculty appointment.",
-    "date_filtered": "2026-12-31"
+    "id": "48c0118a894b6be7",
+    "title": "Assistant Professor of Computer Science (Mobile Device Forensics)",
+    "institution": "Texas A&M International University",
+    "link": "https://jobs.chronicle.com/job/38073321/assistant-professor-of-computer-science-mobile-device-forensics-/",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "The position focuses on mobile device forensics and cyber security within computer science, which does not match the candidate's transportation engineering background.",
+    "date_filtered": "2027-01-01"
   },
   {
-    "id": "3ec4840688af2db3",
-    "title": "Flight Simulator Instructor A320 / B737-EN",
-    "institution": "CAE",
-    "link": "https://kr.linkedin.com/jobs/view/flight-simulator-instructor-a320-b737-en-at-cae-4411538607",
+    "id": "3afa0da6f3e3c415",
+    "title": "Assistant/Associate Professor in Aerospace Engineering",
+    "institution": "University of Miami",
+    "link": "http://engineering.academickeys.com/job/qoydb7hu/TenuredTenureTrack-AssistantAssociate-Professor-in-Aerospace-Engineering-at-University-of-Miami",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "The position focuses on space science, fluid mechanics, and aerospace engineering, which is unrelated to the candidate's core background in transportation systems engineering.",
+    "date_filtered": "2027-01-01"
+  },
+  {
+    "id": "7263548f9a902549",
+    "title": "Assistant Professor - Battery Engineering and Recycling",
+    "institution": "University of North Carolina at Charlotte",
+    "link": "https://engineering.academickeys.com/job/9x4d6neu/Assistant-Professor--Battery-Engineering-and-Recycling",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 2,
+    "fit_reason": "The position focuses on electrochemistry, battery materials, and recycling within mechanical engineering, which does not align with the candidate's expertise in transportation systems and travel demand modeling.",
+    "date_filtered": "2027-01-01"
+  },
+  {
+    "id": "43fa3fb580a7188d",
+    "title": "Assistant Professor (Research)/Post Doctoral Research Faculty in Management @ Kochi",
+    "institution": "Amrita Vishwa Vidyapeetham",
+    "link": "https://jp.linkedin.com/jobs/view/assistant-professor-research-post-doctoral-research-faculty-in-management-%40-kochi-at-amrita-vishwa-vidyapeetham-4505787527",
     "status": "Filtered (Non-Faculty / Seniority)",
     "fit_score": 1,
-    "fit_reason": "Screened out: Role is a non-faculty flight simulator instructor position located outside the target geographic scope (South Korea).",
-    "date_filtered": "2026-12-31"
+    "fit_reason": "Screened out: Location outside target geographic scope (Kochi, India).",
+    "date_filtered": "2027-01-01"
   }
 ]
