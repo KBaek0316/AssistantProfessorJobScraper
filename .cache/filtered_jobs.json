@@ -4280,13 +4280,43 @@
     "date_filtered": "2027-01-01"
   },
   {
+    "id": "0da75d7db4e89c70",
+    "title": "African American Studies: Contract Instructor - College Credit",
+    "institution": "San Diego Community College District",
+    "link": "https://www.higheredjobs.com/search/details.cfm?JobCode=179648262&Title=African%20American%20Studies%3A%20Contract%20Instructor%20%2D%20College%20Credit",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Role is a contract instructor position, not a tenure-track faculty appointment.",
+    "date_filtered": "2027-01-02"
+  },
+  {
+    "id": "f68b6afaaa09c21c",
+    "title": "Lecturer/Assistant Professor of Aviation",
+    "institution": "Middle Georgia State University",
+    "link": "https://www.linkedin.com/jobs/view/lecturer-assistant-professor-of-aviation-eastman-campus-at-middle-georgia-state-university-4507965988",
+    "status": "Filtered (Low Relevance)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: The field of Aviation instruction does not align with the candidate's expertise in Transportation Engineering and Urban Planning.",
+    "date_filtered": "2027-01-02"
+  },
+  {
     "id": "43fa3fb580a7188d",
     "title": "Assistant Professor (Research)/Post Doctoral Research Faculty in Management @ Kochi",
     "institution": "Amrita Vishwa Vidyapeetham",
     "link": "https://jp.linkedin.com/jobs/view/assistant-professor-research-post-doctoral-research-faculty-in-management-%40-kochi-at-amrita-vishwa-vidyapeetham-4505787527",
     "status": "Filtered (Non-Faculty / Seniority)",
     "fit_score": 1,
-    "fit_reason": "Screened out: Location outside target geographic scope (Kochi, India).",
-    "date_filtered": "2027-01-01"
+    "fit_reason": "Screened out: Position is for research faculty/post-doctoral faculty in Management, which is outside the candidate's core engineering/planning field.",
+    "date_filtered": "2027-01-02"
+  },
+  {
+    "id": "d4d49c6a3f50dde5",
+    "title": "Lecturer (Centre for Transcultural Studies) / International Relations",
+    "institution": "Temasek Polytechnic",
+    "link": "https://sg.linkedin.com/jobs/view/lecturer-centre-for-transcultural-studies-international-relations-at-temasek-polytechnic-4497497680",
+    "status": "Filtered (Non-Faculty / Seniority)",
+    "fit_score": 1,
+    "fit_reason": "Screened out: Position is a teaching-focused Lecturer role at a Polytechnic in a non-target field (International Relations).",
+    "date_filtered": "2027-01-02"
   }
 ]
